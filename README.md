@@ -1,31 +1,53 @@
-# LookingGlass Quality Compat 1.22.0
+# LookingGlass Quality Compat
 
-Soft-dependency bridge so **LookingGlass** shows calculated stats for **Quality** variants.
+Compatibility bridge to makes [LookingGlass](https://thunderstore.io/package/DropPod/LookingGlass/) item tooltips show **Quality** stacking correctly: secondary lines, mixed-tier totals, equipment stats, and optional supports for other modded quality items.
 
-## Supports
+## Requirements
 
-* **Quality** (vanilla) — effective stacks + secondary formulas + MixedTier
-* **ClassicItemsQuality** — CIR secondaries (incl. Permafrost HF67); defers when CIQ owns LookingGlass
-* **MoreQuality** — Starstorm 2 / Hallowed Concepts items, hexes, equipment
-* **Faithful** — quality secondaries from CreateQualitySetting defaults + robust name matching
+- BepInEx
+- LookingGlass
+- Quality
+- Risk of Options (config UI)
+
+## Features (1.0.0)
+
+| Feature                             | Description                                                                                       |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Quality-to-LookingGlass integration | Adds Quality information to LookingGlass item-stat displays.                                      |
+| Effective stack calculation         | Can use total effective stacks across quality groups instead of treating each tier independently. |
+| Tier-aware secondary stats          | Displays secondary stat formulas according to the item's quality tier.                            |
+| Highest-tier-only support           | Handles bonuses where only the highest owned quality tier should determine the value.             |
+| Luck & Unique secondary support           | Handles luck bonus for items that benefit from it to determine the value.             |
+| Unique secondary support           | Handles secondary stats special interaction (Ex: Quality Will-o'-the-wisp will show increased explosion size on items that it work on like sticky bomb.             |
+| Quality group discovery             | Detects and incorporates quality groups from supported mods.                                      |
+| LookingGlass definition mirroring   | Reuses existing LookingGlass stat definitions where available.                                    |
+| Fallback stat registration          | Registers fallback entries for items without existing LookingGlass definitions.                   |
+| Expanded secondary formulas         | Adds quality-aware secondary stat calculations to existing item groups.                           |
+| Optional mod detection              | Detects integrations such as ClassicItemsQuality, MoreQuality and Faithful.                       |
+## Features Showcase
+
+
+
+
+
+### Supported integrations 
+
+- Quality (ItemQualities)
+- ClassicItemsQuality
+- MoreQuality
+- Faithful
 
 ## Install
 
-1. LookingGlass, Quality (and optional CIQ / MoreQuality / Faithful)
-2. Drop `LookingGlassQualityCompat.dll` into `BepInEx/plugins`
+Thunderstore / r2modman recommended.
 
-## Config
+Manual: place `LookingGlassQualityCompat.dll` in `BepInEx/plugins/`.
 
-`BepInEx/config/com.LookingGlassQualityCompat.cfg` (also Risk of Options when present)
+## Credits & License
 
-* `UseEffectiveStacks` — base formulas use group total stacks
-* `ShowTextDerivedLines` / `ShowEquipmentValues` / `HideZeroLines` / etc.
+* **[LookingGlass](https://github.com/Wet-Boys/LookingGlass)** by **Wet-Boys (DropPod)** Referenced for UI/stat integration and adapted for quality items stats calculation formulas. Licensed under **LGPL-3.0**.
+* **[Quality (RoR2_ItemQualities)](https://github.com/Goorakh/RoR2_ItemQualities)** by **Goorakh** Referenced for Quality tier hooks, formulas and item definitions. Licensed under the **MIT License** (`Copyright (c) 2025 Gorakh`).
+* **[Faithful](https://github.com/Matt-Wild/faithful)** by **Matt-Wild** Referenced for Quality tier hooks, formulas and item definitions.
 
-## Build
+This compatibility mod is licensed under the **GNU Lesser General Public License v3.0 (LGPL-3.0)**. Full source code is available on [GitHub](https://github.com/SolusHeartGPT/LookingGlassQualityCompat).
 
-Point csproj HintPaths at your RoR2 + mod assemblies, then `dotnet build -c Release`.
-
-
-## 1.22.3
-
-Updated ClassicItemsQuality Royal Medallion stats for the Hotfix80 Royal Favor collectible blue-orb implementation.

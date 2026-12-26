@@ -1,8 +1,8 @@
 {
   "name": "LookingGlassQualityCompat",
-  "version_number": "1.22.4",
+  "version_number": "1.0.0",
   "website_url": "",
-  "description": "LookingGlass + Quality compatibility, including ClassicItemsQuality Royal Favor blue-orb stats.",
+  "description": "Adds LookingGlass item stat descriptions and scaling formulas for Quality items. Include Optional supports for other modded quality items.",
   "dependencies": [
     "bbepis-BepInExPack-5.4.2113",
     "DropPod-LookingGlass-1.16.4",
