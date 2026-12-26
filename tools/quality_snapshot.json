@@ -1,0 +1,3679 @@
+{
+"code": {
+"AddComponent": {
+"hash": "4d5ce5f1aa67",
+"reads": []
+},
+"AddVoidDamageType": {
+"hash": "cabb4f48de6f",
+"reads": []
+},
+"AddVoidDamageTypeDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"AdditionalBarInfos": {
+"hash": "fb1a21e4b48c",
+"reads": []
+},
+"AllowPrayerBeadsXpGainDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"AssetAsyncReferenceManagerInstance": {
+"hash": "465960338951",
+"reads": []
+},
+"AsyncOperationHandleStaticData`1": {
+"hash": "a7922d867828",
+"reads": []
+},
+"BaseState": {
+"hash": "bbeb1fd2c3a3",
+"reads": []
+},
+"BodyBehaviorInfo": {
+"hash": "abfcfe63a080",
+"reads": []
+},
+"BodyBuffCountChangedDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"BodyBuffGainedOrLostDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"BuffGroupAssociationAttribute": {
+"hash": "b210e40e52ee",
+"reads": []
+},
+"BuffQualityGroups": {
+"hash": "0a79743c25a6",
+"reads": []
+},
+"BulletRicochetManager": {
+"hash": "e4140e961add",
+"reads": []
+},
+"CheckCustomTransformationTypeDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"CheckInventoryCleanupDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ComponentFieldAddressableAssignment": {
+"hash": "bb83f15e7991",
+"reads": []
+},
+"ConsumeQualitySaleStarsDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ConsumeQualityWatchesDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"CostTypeCatalog_IsAffordableItem_orig": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"CountDown": {
+"hash": "94feb6573f41",
+"reads": []
+},
+"DamageInfoData": {
+"hash": "80d79d03cdd7",
+"reads": []
+},
+"DelayedHitHandler": {
+"hash": "1701e8a392d9",
+"reads": []
+},
+"DisableBuffCountHooksScope": {
+"hash": "34668c0b78b0",
+"reads": []
+},
+"EntityStates.BossGroupHealNovaController.BossGroupHealNovaPulse": {
+"hash": "b06718713a27",
+"reads": []
+},
+"EntityStates.BossGroupHealNovaController.BossGroupHealNovaWindup": {
+"hash": "8161ef2c5b36",
+"reads": []
+},
+"EntityStates.FriendUnit.FriendUnitPunt": {
+"hash": "713bed2caba4",
+"reads": []
+},
+"EntityStates.FriendUnit.FriendUnitPuntImpact": {
+"hash": "f18b9db94bdb",
+"reads": [
+"PhysicsProjectile"
+]
+},
+"EntityStates.MushroomShield.MushroomBubbleBaseState": {
+"hash": "6c8d6fdb639a",
+"reads": []
+},
+"EntityStates.MushroomShield.MushroomBubbleDeploy": {
+"hash": "565ff2d8fb29",
+"reads": [
+"Mushroom"
+]
+},
+"EntityStates.MushroomShield.MushroomBubbleFlashOut": {
+"hash": "b63bf296f298",
+"reads": []
+},
+"EntityStates.MushroomShield.MushroomBubbleUndeploy": {
+"hash": "3d706674cfa7",
+"reads": []
+},
+"EntityStates.ParryProjectile.ParryProjectileFire": {
+"hash": "d76c1059f227",
+"reads": []
+},
+"EntityStates.QuestVolatileBatteryQuality.QuestVolatileBatteryQualityBaseState": {
+"hash": "2f2bd0b4d500",
+"reads": []
+},
+"EntityStates.QuestVolatileBatteryQuality.QuestVolatileBatteryQualityCountDown": {
+"hash": "ea33401cf717",
+"reads": []
+},
+"EntityStates.QuestVolatileBatteryQuality.QuestVolatileBatteryQualityMonitor": {
+"hash": "73b11f84abc3",
+"reads": []
+},
+"EntityStates.RoboBallBuddy.ChargeQualityGigaBeam": {
+"hash": "34a11ff1e50d",
+"reads": []
+},
+"EntityStates.RoboBallBuddy.FireQualityGigaBeam": {
+"hash": "f61bb2b24c5f",
+"reads": [
+"RoboBallBuddyItem"
+]
+},
+"EntityStates.SharedSufferingOrb.SharedSufferingOrbDeath": {
+"hash": "e6b024549d92",
+"reads": []
+},
+"EntityStates.SprintArmorDash.SprintArmorDashBounce": {
+"hash": "7455cd847c09",
+"reads": [
+"SprintArmor"
+]
+},
+"EntityStates.SprintArmorDash.SprintArmorDashDashingState": {
+"hash": "f532a404ac67",
+"reads": [
+"SprintArmor"
+]
+},
+"EntityStates.SprintArmorDash.SprintArmorDashIdle": {
+"hash": "e5a6e5bbcb08",
+"reads": []
+},
+"EntityStates.VagrantNovaItemQuality.BaseVagrantNovaItemQualityState": {
+"hash": "4d0afae0aafe",
+"reads": [
+"NovaOnLowHealth"
+]
+},
+"EntityStates.VagrantNovaItemQuality.ChargingState": {
+"hash": "1ce2c285b949",
+"reads": []
+},
+"EntityStates.VagrantNovaItemQuality.DetonateState": {
+"hash": "d48792d60f1a",
+"reads": []
+},
+"EntityStates.VagrantNovaItemQuality.ReadyState": {
+"hash": "260f8805825c",
+"reads": []
+},
+"EntityStates.VagrantNovaItemQualityStandalone.BaseVagrantNovaItemQualityStandaloneState": {
+"hash": "b56178f71ce2",
+"reads": [
+"NovaOnLowHealth"
+]
+},
+"EntityStates.VagrantNovaItemQualityStandalone.ChargingState": {
+"hash": "cc5659610aa9",
+"reads": []
+},
+"EntityStates.VagrantNovaItemQualityStandalone.DetonateState": {
+"hash": "7b98f7324c46",
+"reads": []
+},
+"EquipmentAction": {
+"hash": "a1050ebf4c97",
+"reads": []
+},
+"EquipmentDroneSpawner": {
+"hash": "7b9692aa69e6",
+"reads": []
+},
+"EquipmentGroupAssociationAttribute": {
+"hash": "66097e2cf28e",
+"reads": []
+},
+"EquipmentQualityGroups": {
+"hash": "53f32b540e54",
+"reads": []
+},
+"EquipmentSlotBFGQualityInfo": {
+"hash": "46654262a632",
+"reads": []
+},
+"ExtraData": {
+"hash": "80d79d03cdd7",
+"reads": []
+},
+"General": {
+"hash": "5149c8bee2bc",
+"reads": []
+},
+"GenericSkillDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"GetBaseQualityIsWorldUniqueDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"GetComponent": {
+"hash": "8dd11e7947ed",
+"reads": []
+},
+"GetDamageCoefficientDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"GetDefaultRangeDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"GetHealingOrbPrefabDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"GetSawLoopParamsDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"GetShouldFireLargeFireworkDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"GoldGatFireQualityFields": {
+"hash": "ffaee4a745a7",
+"reads": []
+},
+"HealPulse": {
+"hash": "4ce7273ed7ac",
+"reads": []
+},
+"Idle": {
+"hash": "faf2a12773ca",
+"reads": []
+},
+"IgnoreXpChunk": {
+"hash": "b327df7328c0",
+"reads": []
+},
+"IncrementQualityTierDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"InstanceData": {
+"hash": "5b4ab6ad2dda",
+"reads": []
+},
+"Interface": {
+"hash": "ecf8fe0de4e7",
+"reads": []
+},
+"IsQualityRegeneratingScrapDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"IsRegeneratingScrapDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ItemGrantEffectStep": {
+"hash": "43572da732e8",
+"reads": []
+},
+"ItemGrantTracker": {
+"hash": "1248d6290438",
+"reads": []
+},
+"ItemGroupAssociationAttribute": {
+"hash": "ba3325ba5b0f",
+"reads": []
+},
+"ItemQualities.AddressableMeshPreview": {
+"hash": "55f3a0212396",
+"reads": []
+},
+"ItemQualities.AkDefaultAudioListenerObserver": {
+"hash": "fdb7871d814b",
+"reads": []
+},
+"ItemQualities.AnimationEffectSetExplosionScalePatch": {
+"hash": "f999c8debdba",
+"reads": []
+},
+"ItemQualities.AnimationPrefabSetOwnershipPatch": {
+"hash": "d4ee20481490",
+"reads": []
+},
+"ItemQualities.Assets.ItemQualities.Scripts.Items.BearQualityItemBehavior": {
+"hash": "3a699fd5e4ce",
+"reads": [
+"Bear"
+]
+},
+"ItemQualities.Assets.ItemQualities.Scripts.SetEffectDurationFromEffectData": {
+"hash": "968246c08418",
+"reads": []
+},
+"ItemQualities.AssignAddressableReferences": {
+"hash": "5d44eab5cd9a",
+"reads": []
+},
+"ItemQualities.AttackCollisionHooks": {
+"hash": "6ad7bf29a4bf",
+"reads": []
+},
+"ItemQualities.AxisBillboard": {
+"hash": "667786ef2ce0",
+"reads": []
+},
+"ItemQualities.BarrierPickup": {
+"hash": "ef3904ab188c",
+"reads": []
+},
+"ItemQualities.BlastAttackInfo": {
+"hash": "adcb85c6f085",
+"reads": []
+},
+"ItemQualities.BodyAttachmentVFXController": {
+"hash": "3edf1308771c",
+"reads": []
+},
+"ItemQualities.BoomerangProjectileHooks": {
+"hash": "8d327ccb3040",
+"reads": []
+},
+"ItemQualities.BoomerangProjectileQualityController": {
+"hash": "636a93ba5c97",
+"reads": []
+},
+"ItemQualities.BossArenaHealNovaManager": {
+"hash": "dd856b624bb1",
+"reads": [
+"TPHealingNova"
+]
+},
+"ItemQualities.BossGroupHealNovaSpawner": {
+"hash": "9ac0cf5c10a4",
+"reads": [
+"TPHealingNova"
+]
+},
+"ItemQualities.BuffQualityCounts": {
+"hash": "c4507962fad8",
+"reads": []
+},
+"ItemQualities.BuffQualityGroup": {
+"hash": "1826105003b0",
+"reads": []
+},
+"ItemQualities.BuffTemporaryHealthSource": {
+"hash": "93acc6d2992d",
+"reads": []
+},
+"ItemQualities.Buffs.BuffHooks": {
+"hash": "681c0396199a",
+"reads": []
+},
+"ItemQualities.Buffs.BugBlockQualityBuffBehavior": {
+"hash": "a2069bd5579e",
+"reads": []
+},
+"ItemQualities.Buffs.Energized": {
+"hash": "43c8809d3adc",
+"reads": [
+"EnergizedOnEquipmentUse"
+]
+},
+"ItemQualities.Buffs.LifeSteal": {
+"hash": "ba47c7ae0067",
+"reads": []
+},
+"ItemQualities.Buffs.LifeStealSpeed": {
+"hash": "fa6127a04740",
+"reads": []
+},
+"ItemQualities.Buffs.QualityBuffBodyBehavior": {
+"hash": "d26820cc42c4",
+"reads": []
+},
+"ItemQualities.Buffs.Slow60": {
+"hash": "d7b39208d398",
+"reads": []
+},
+"ItemQualities.BugPickup": {
+"hash": "4adb77238f7f",
+"reads": []
+},
+"ItemQualities.BugSwarmController": {
+"hash": "49183dd39be3",
+"reads": []
+},
+"ItemQualities.BulletAttackExplicitTracerOriginPatch": {
+"hash": "c347d601edc4",
+"reads": []
+},
+"ItemQualities.Caching.AssemblyCacheHeader": {
+"hash": "41b481b08798",
+"reads": []
+},
+"ItemQualities.Caching.CacheFileHelper": {
+"hash": "49636c3036c7",
+"reads": []
+},
+"ItemQualities.CharacterBodyExtraStatsTracker": {
+"hash": "406b2f82c1b3",
+"reads": [
+"ExecuteLowHealthElite",
+"JumpBoost",
+"NovaOnLowHealth",
+"Phasing"
+]
+},
+"ItemQualities.CharacterMasterExtraStatsTracker": {
+"hash": "e5104ace6029",
+"reads": []
+},
+"ItemQualities.CharacterOutlineVisualEffect": {
+"hash": "c9a2c099e1f4",
+"reads": []
+},
+"ItemQualities.ColorRampDef": {
+"hash": "33c16a4caaab",
+"reads": []
+},
+"ItemQualities.CommonTextures": {
+"hash": "41f223d1e219",
+"reads": []
+},
+"ItemQualities.ComponentCache": {
+"hash": "75277dae7f42",
+"reads": []
+},
+"ItemQualities.Config.AcceptableValueMax`1": {
+"hash": "b52e5ca5e492",
+"reads": []
+},
+"ItemQualities.Config.AcceptableValueMin`1": {
+"hash": "47ea560ffaaa",
+"reads": []
+},
+"ItemQualities.Configs": {
+"hash": "408edbe8e48e",
+"reads": []
+},
+"ItemQualities.ConstantBoneOffset": {
+"hash": "621fd3c04f4d",
+"reads": []
+},
+"ItemQualities.ContagiousItemQualityHandler": {
+"hash": "6690f45f1a6b",
+"reads": []
+},
+"ItemQualities.ContentManagement.ContentInitializerArgs": {
+"hash": "7aa867b86b96",
+"reads": []
+},
+"ItemQualities.ContentManagement.ContentInitializerAttribute": {
+"hash": "c64652ff8d0a",
+"reads": []
+},
+"ItemQualities.ContentManagement.ExtendedContentPack": {
+"hash": "ab487a302411",
+"reads": []
+},
+"ItemQualities.ContentManagement.IAsyncAssetGenerator": {
+"hash": "c4e968473951",
+"reads": []
+},
+"ItemQualities.ContentManagement.IAsyncContentLoadCallback": {
+"hash": "386a96417af5",
+"reads": []
+},
+"ItemQualities.ContentManagement.IContentLoadCallback": {
+"hash": "386a96417af5",
+"reads": []
+},
+"ItemQualities.ContentManagement.PartitionedProgress`1": {
+"hash": "87559ce7647e",
+"reads": []
+},
+"ItemQualities.ContentManagement.ProgressPartition": {
+"hash": "cabbfab59dee",
+"reads": []
+},
+"ItemQualities.ContentManagement.ProjectileExplosionEffectScaleFixHelper": {
+"hash": "2172f9edafb8",
+"reads": []
+},
+"ItemQualities.ContentManagement.QualityContagiousItemHelper": {
+"hash": "782769c4bf07",
+"reads": []
+},
+"ItemQualities.ContentManagement.QualityContentLoadArgs": {
+"hash": "f280abb13316",
+"reads": []
+},
+"ItemQualities.ContentManagement.QualityContentManager": {
+"hash": "df3bb7b68e10",
+"reads": []
+},
+"ItemQualities.CursedBookSpellQualityHandler": {
+"hash": "566a29c5e2e3",
+"reads": []
+},
+"ItemQualities.CustomCostTypeIndex": {
+"hash": "712f706b0428",
+"reads": [
+"RegeneratingScrap",
+"RegeneratingScrapConsumed"
+]
+},
+"ItemQualities.CustomInteractableHandler": {
+"hash": "e4b54c9b86ec",
+"reads": []
+},
+"ItemQualities.CustomTransformationTypes": {
+"hash": "d6e1edf6006f",
+"reads": []
+},
+"ItemQualities.DamageTypes": {
+"hash": "aec9118207b6",
+"reads": []
+},
+"ItemQualities.DelayBlastExtraStats": {
+"hash": "65f7f1d67605",
+"reads": []
+},
+"ItemQualities.DelayedHealPackController": {
+"hash": "b44a011f934f",
+"reads": []
+},
+"ItemQualities.DifficultyScaling": {
+"hash": "5c4cba29a76b",
+"reads": []
+},
+"ItemQualities.DisableInPlaymodePrefab": {
+"hash": "e44df9c21360",
+"reads": []
+},
+"ItemQualities.DroneBackupReviveFix": {
+"hash": "cff0750955c6",
+"reads": []
+},
+"ItemQualities.DroneShootableAttachmentController": {
+"hash": "18d45e385bfa",
+"reads": [
+"DronesDropDynamite"
+]
+},
+"ItemQualities.DropPodQualityController": {
+"hash": "6bb1bc6154aa",
+"reads": []
+},
+"ItemQualities.DropTableQualityHandler": {
+"hash": "a3a62547b7f6",
+"reads": []
+},
+"ItemQualities.EffectCatalogUtils": {
+"hash": "b07fde83aaa7",
+"reads": []
+},
+"ItemQualities.EffectScalingFixer": {
+"hash": "8c8acecb354e",
+"reads": []
+},
+"ItemQualities.EntityStatePatcher": {
+"hash": "76feaaae9551",
+"reads": []
+},
+"ItemQualities.EquipmentQualityGroup": {
+"hash": "68c921e1502e",
+"reads": []
+},
+"ItemQualities.Equipments.BFG": {
+"hash": "f4a30be696c1",
+"reads": []
+},
+"ItemQualities.Equipments.BFGQualityController": {
+"hash": "81a0081ff849",
+"reads": []
+},
+"ItemQualities.Equipments.Blackhole": {
+"hash": "e9e579626efd",
+"reads": []
+},
+"ItemQualities.Equipments.BossHunter": {
+"hash": "5c65e1baaf1c",
+"reads": []
+},
+"ItemQualities.Equipments.BossHunterConsumed": {
+"hash": "70f0f08f281b",
+"reads": []
+},
+"ItemQualities.Equipments.Cleanse": {
+"hash": "d9c10dcc5860",
+"reads": []
+},
+"ItemQualities.Equipments.CommandMissile": {
+"hash": "633e97a891b6",
+"reads": []
+},
+"ItemQualities.Equipments.CritOnUse": {
+"hash": "792131d0069a",
+"reads": []
+},
+"ItemQualities.Equipments.DeathProjectile": {
+"hash": "a0dfbc01d8fe",
+"reads": []
+},
+"ItemQualities.Equipments.DroneBackup": {
+"hash": "904e419fc052",
+"reads": []
+},
+"ItemQualities.Equipments.EquipmentHooks": {
+"hash": "d19e38bdaf79",
+"reads": []
+},
+"ItemQualities.Equipments.FireBallDash": {
+"hash": "6c1305b32881",
+"reads": []
+},
+"ItemQualities.Equipments.FireballVehicleQualityController": {
+"hash": "2d0357b23288",
+"reads": []
+},
+"ItemQualities.Equipments.Fruit": {
+"hash": "1f6567931a0e",
+"reads": []
+},
+"ItemQualities.Equipments.GainArmor": {
+"hash": "1125a7993ad9",
+"reads": []
+},
+"ItemQualities.Equipments.Gateway": {
+"hash": "4399e361881d",
+"reads": []
+},
+"ItemQualities.Equipments.GatewayQualityAttachment": {
+"hash": "8357024de17a",
+"reads": []
+},
+"ItemQualities.Equipments.GoldGat": {
+"hash": "9f5abdcccf54",
+"reads": []
+},
+"ItemQualities.Equipments.GummyClone": {
+"hash": "bb6752822188",
+"reads": [
+"QualityTier"
+]
+},
+"ItemQualities.Equipments.HealAndRevive": {
+"hash": "368d1c80788d",
+"reads": []
+},
+"ItemQualities.Equipments.HealAndReviveConsumed": {
+"hash": "203e935898ab",
+"reads": []
+},
+"ItemQualities.Equipments.Jetpack": {
+"hash": "2d22f0e32e9d",
+"reads": []
+},
+"ItemQualities.Equipments.JetpackQualityController": {
+"hash": "cc07e6163326",
+"reads": []
+},
+"ItemQualities.Equipments.LifestealOnHit": {
+"hash": "6cb9ff069f8d",
+"reads": []
+},
+"ItemQualities.Equipments.Lightning": {
+"hash": "629d00a1bd0f",
+"reads": []
+},
+"ItemQualities.Equipments.Molotov": {
+"hash": "a53bf39d0194",
+"reads": []
+},
+"ItemQualities.Equipments.MultiShopCard": {
+"hash": "4f2c16642f60",
+"reads": []
+},
+"ItemQualities.Equipments.Parry": {
+"hash": "e0fd78aa553b",
+"reads": []
+},
+"ItemQualities.Equipments.ParryQualityEquipmentBehavior": {
+"hash": "728ca537f2b0",
+"reads": []
+},
+"ItemQualities.Equipments.PassiveHealing": {
+"hash": "525fc7cdf632",
+"reads": []
+},
+"ItemQualities.Equipments.QualityEquipmentBodyBehavior": {
+"hash": "3cb0d969662d",
+"reads": []
+},
+"ItemQualities.Equipments.QuestVolatileBattery": {
+"hash": "80f49058cdf7",
+"reads": []
+},
+"ItemQualities.Equipments.QuestVolatileBatteryAttachment": {
+"hash": "5c298f49ca85",
+"reads": []
+},
+"ItemQualities.Equipments.QuestVolatileBatteryPickup": {
+"hash": "0128cbd6a3f1",
+"reads": []
+},
+"ItemQualities.Equipments.Recycle": {
+"hash": "33dafc370d8b",
+"reads": []
+},
+"ItemQualities.Equipments.Saw": {
+"hash": "cfddc789e2ee",
+"reads": []
+},
+"ItemQualities.Equipments.Scanner": {
+"hash": "e698b4e99b06",
+"reads": []
+},
+"ItemQualities.Equipments.TeamWarCry": {
+"hash": "f2eb7c385038",
+"reads": []
+},
+"ItemQualities.Equipments.VendingMachine": {
+"hash": "f8b0ed6d44c7",
+"reads": []
+},
+"ItemQualities.EventFilter": {
+"hash": "a12118ff14bc",
+"reads": []
+},
+"ItemQualities.ExplosionInfoCatalog": {
+"hash": "d8a41311fc47",
+"reads": []
+},
+"ItemQualities.ExplosionInfoDef": {
+"hash": "a920e3e5259f",
+"reads": []
+},
+"ItemQualities.ExplosionRangeIndicatorScaler": {
+"hash": "a9eb774f1197",
+"reads": []
+},
+"ItemQualities.FriendUnitQualityController": {
+"hash": "8e3d61cfdd68",
+"reads": [
+"PhysicsProjectile"
+]
+},
+"ItemQualities.GatewayQualityPickupController": {
+"hash": "6b94e2af3ddd",
+"reads": []
+},
+"ItemQualities.GatewayQualityPickupSearch": {
+"hash": "fbc4d3ffc248",
+"reads": []
+},
+"ItemQualities.GatewayQualityPickupSearchFilter": {
+"hash": "8cd275c33939",
+"reads": []
+},
+"ItemQualities.GatewayQualityPickupSearchSelector": {
+"hash": "34f0f0d438b1",
+"reads": []
+},
+"ItemQualities.GenericDurationComponent": {
+"hash": "9c9d9d590346",
+"reads": []
+},
+"ItemQualities.GenericNetworkedObjectAttachment": {
+"hash": "20255aa47041",
+"reads": []
+},
+"ItemQualities.GenericSkillHooks": {
+"hash": "5a3a94400341",
+"reads": []
+},
+"ItemQualities.HealOnCritScytheHandler": {
+"hash": "e566a0c2cab8",
+"reads": [
+"HealOnCrit"
+]
+},
+"ItemQualities.HealTargetOnDamaged": {
+"hash": "04c62fefd982",
+"reads": []
+},
+"ItemQualities.HealthBarHooks": {
+"hash": "e72e1badcbc4",
+"reads": [
+"NovaOnLowHealth",
+"Phasing"
+]
+},
+"ItemQualities.HiddenPickupPingPatch": {
+"hash": "07afc0b361b5",
+"reads": []
+},
+"ItemQualities.INetworkedObjectAttachmentListener": {
+"hash": "a56f666eaaea",
+"reads": []
+},
+"ItemQualities.IObjectCollideFilter": {
+"hash": "6361a8b5b9fa",
+"reads": []
+},
+"ItemQualities.ITemporaryHealthSource": {
+"hash": "3b95a75f72d4",
+"reads": []
+},
+"ItemQualities.IgnoredCollisionsProvider": {
+"hash": "f4c84cdbb5a9",
+"reads": []
+},
+"ItemQualities.IncreaseHealingItemDisplayUpdater": {
+"hash": "bf9f95650ab2",
+"reads": []
+},
+"ItemQualities.InstantiateAddressablePrefab": {
+"hash": "42b2f8fb5c0e",
+"reads": []
+},
+"ItemQualities.InteractOnTimer": {
+"hash": "824a18bc6b2b",
+"reads": []
+},
+"ItemQualities.InteractableAttachment": {
+"hash": "50ef20e9acea",
+"reads": []
+},
+"ItemQualities.InteractableAttachmentEffect": {
+"hash": "4d4fea8cbe9f",
+"reads": []
+},
+"ItemQualities.InteractableCatalog": {
+"hash": "6b35e6aa2053",
+"reads": []
+},
+"ItemQualities.InteractableDef": {
+"hash": "e76e025f4184",
+"reads": []
+},
+"ItemQualities.InteractableInfoProvider": {
+"hash": "c6907472230b",
+"reads": []
+},
+"ItemQualities.InteractableSearch": {
+"hash": "711535b36c02",
+"reads": []
+},
+"ItemQualities.InteractableSearchFilter": {
+"hash": "c918ac5ff0d3",
+"reads": []
+},
+"ItemQualities.InteractableSearchSelector": {
+"hash": "426f1ae452d8",
+"reads": []
+},
+"ItemQualities.InventoryRestackQualityPatch": {
+"hash": "4c7af3465c72",
+"reads": []
+},
+"ItemQualities.ItemCostQualityPatch": {
+"hash": "16dfeddc9b2d",
+"reads": [
+"RegeneratingScrap"
+]
+},
+"ItemQualities.ItemDiscoveryFix": {
+"hash": "a4cc2109b891",
+"reads": []
+},
+"ItemQualities.ItemQualitiesContent": {
+"hash": "66600f023660",
+"reads": []
+},
+"ItemQualities.ItemQualitiesPlugin": {
+"hash": "d8afee176c0c",
+"reads": []
+},
+"ItemQualities.ItemQualityCounts": {
+"hash": "6830dc45c84d",
+"reads": []
+},
+"ItemQualities.ItemQualityGroup": {
+"hash": "9823fe0452d3",
+"reads": []
+},
+"ItemQualities.ItemTags": {
+"hash": "b0a8764da250",
+"reads": []
+},
+"ItemQualities.Items.AlienHead": {
+"hash": "3aa6a5a2926e",
+"reads": [
+"AlienHead"
+]
+},
+"ItemQualities.Items.ArmorPlate": {
+"hash": "01d97104e6a1",
+"reads": [
+"ArmorPlate"
+]
+},
+"ItemQualities.Items.ArmorPlateQualityItemBehavior": {
+"hash": "6a347251a156",
+"reads": [
+"ArmorPlate"
+]
+},
+"ItemQualities.Items.ArmorReductionOnHitQualityItemBehavior": {
+"hash": "3491fc5bbbd3",
+"reads": [
+"ArmorReductionOnHit"
+]
+},
+"ItemQualities.Items.AttackSpeedAndMoveSpeed": {
+"hash": "3aa56830016a",
+"reads": [
+"AttackSpeedAndMoveSpeed"
+]
+},
+"ItemQualities.Items.AttackSpeedOnCrit": {
+"hash": "3073f672485f",
+"reads": [
+"AttackSpeedOnCrit"
+]
+},
+"ItemQualities.Items.AttackSpeedOnCritQualityItemBehavior": {
+"hash": "fda86dbc639e",
+"reads": [
+"AttackSpeedOnCrit"
+]
+},
+"ItemQualities.Items.AttackSpeedPerNearbyAllyOrEnemy": {
+"hash": "e24f158cfe33",
+"reads": [
+"AttackSpeedPerNearbyAllyOrEnemy"
+]
+},
+"ItemQualities.Items.AttackSpeedPerNearbyColliderQualityController": {
+"hash": "dd4e6aa261d0",
+"reads": [
+"AttackSpeedPerNearbyAllyOrEnemy"
+]
+},
+"ItemQualities.Items.Bandolier": {
+"hash": "e7881031fc12",
+"reads": [
+"Bandolier"
+]
+},
+"ItemQualities.Items.BandolierQualityInfo": {
+"hash": "8a6c1b756a72",
+"reads": []
+},
+"ItemQualities.Items.BarrageOnBoss": {
+"hash": "5cc16dff3b31",
+"reads": [
+"BarrageOnBoss"
+]
+},
+"ItemQualities.Items.BarrierOnCooldown": {
+"hash": "a8bd67485a50",
+"reads": [
+"BarrierOnCooldown"
+]
+},
+"ItemQualities.Items.BarrierOnKill": {
+"hash": "46d2f4835bf0",
+"reads": [
+"BarrierOnKill"
+]
+},
+"ItemQualities.Items.BarrierOnOverHeal": {
+"hash": "23cf23c40592",
+"reads": [
+"BarrierOnOverHeal"
+]
+},
+"ItemQualities.Items.BearVoid": {
+"hash": "d0aa4cb2b9d7",
+"reads": [
+"BearVoid"
+]
+},
+"ItemQualities.Items.BeetleGland": {
+"hash": "cc77776fad5f",
+"reads": [
+"BeetleGland"
+]
+},
+"ItemQualities.Items.BeetleGlandGuardQualityItemBehavior": {
+"hash": "217b0cfe2c43",
+"reads": [
+"BeetleGlandGuardItem"
+]
+},
+"ItemQualities.Items.Behemoth": {
+"hash": "a88bcbf22c36",
+"reads": [
+"Behemoth"
+]
+},
+"ItemQualities.Items.BleedOnHit": {
+"hash": "fd74d2af8aca",
+"reads": [
+"BleedOnHit"
+]
+},
+"ItemQualities.Items.BleedOnHitAndExplode": {
+"hash": "15da2db0ca6c",
+"reads": [
+"BleedOnHitAndExplode"
+]
+},
+"ItemQualities.Items.BleedOnHitVoid": {
+"hash": "f443eeb9b424",
+"reads": [
+"BleedOnHitVoid"
+]
+},
+"ItemQualities.Items.BonusGoldPackOnKill": {
+"hash": "0e16885b3190",
+"reads": []
+},
+"ItemQualities.Items.BonusGoldPackOnKillQualityItemBehavior": {
+"hash": "e19481a2c981",
+"reads": [
+"BonusGoldPackOnKill"
+]
+},
+"ItemQualities.Items.BoostAllStats": {
+"hash": "a2a3cbef614d",
+"reads": [
+"BoostAllStats"
+]
+},
+"ItemQualities.Items.BoostAllStatsQualityItemBehavior": {
+"hash": "d4861f3a1474",
+"reads": [
+"BoostAllStats"
+]
+},
+"ItemQualities.Items.BoostDamageVoidQualityItemBehavior": {
+"hash": "1fc421b59ee6",
+"reads": [
+"BoostDamageVoid"
+]
+},
+"ItemQualities.Items.BossDamageBonus": {
+"hash": "d4b64c7e34b9",
+"reads": [
+"BossDamageBonus"
+]
+},
+"ItemQualities.Items.BossDamageBonusQualityItemBehavior": {
+"hash": "21bb8ad80b2c",
+"reads": [
+"BossDamageBonus"
+]
+},
+"ItemQualities.Items.BounceNearby": {
+"hash": "bd9256f80e4a",
+"reads": [
+"BounceNearby"
+]
+},
+"ItemQualities.Items.ChainLightning": {
+"hash": "6446820c3038",
+"reads": [
+"ChainLightning"
+]
+},
+"ItemQualities.Items.ChainLightningArcController": {
+"hash": "66ea12474845",
+"reads": [
+"ChainLightning"
+]
+},
+"ItemQualities.Items.ChainLightningVoid": {
+"hash": "e9bf90d0eac4",
+"reads": [
+"ChainLightningVoid"
+]
+},
+"ItemQualities.Items.CloverVoid": {
+"hash": "a96710672435",
+"reads": [
+"CloverVoid"
+]
+},
+"ItemQualities.Items.ConstructBubble": {
+"hash": "e9423e7d91b1",
+"reads": [
+"ConstructBubble"
+]
+},
+"ItemQualities.Items.ConstructBubbleQualityItemBehavior": {
+"hash": "d3fd2b605867",
+"reads": [
+"ConstructBubble"
+]
+},
+"ItemQualities.Items.CritAtLowerElevation": {
+"hash": "b5b10c3e3e7a",
+"reads": [
+"CritAtLowerElevation"
+]
+},
+"ItemQualities.Items.CritDamage": {
+"hash": "0d380477fc9f",
+"reads": [
+"CritDamage"
+]
+},
+"ItemQualities.Items.CritGlasses": {
+"hash": "857b069ceafb",
+"reads": [
+"CritGlasses"
+]
+},
+"ItemQualities.Items.CritGlassesVoid": {
+"hash": "a36cb252b8f9",
+"reads": [
+"CritGlassesVoid"
+]
+},
+"ItemQualities.Items.Crowbar": {
+"hash": "9ee7a5d0efcf",
+"reads": [
+"Crowbar"
+]
+},
+"ItemQualities.Items.CrowbarQualityItemBehavior": {
+"hash": "cd2709cc6b6a",
+"reads": [
+"Crowbar"
+]
+},
+"ItemQualities.Items.Dagger": {
+"hash": "2d217d32ca96",
+"reads": [
+"Dagger"
+]
+},
+"ItemQualities.Items.DeathMark": {
+"hash": "3bcb98e48e7c",
+"reads": [
+"DeathMark"
+]
+},
+"ItemQualities.Items.DeathMarkQualityItemBehavior": {
+"hash": "84770eb12149",
+"reads": [
+"DeathMark"
+]
+},
+"ItemQualities.Items.DelayedDamage": {
+"hash": "d66e05d62196",
+"reads": [
+"DelayedDamage"
+]
+},
+"ItemQualities.Items.DroneWeapons": {
+"hash": "2a0cb01a09ce",
+"reads": [
+"DroneWeapons",
+"QualityTier"
+]
+},
+"ItemQualities.Items.DroneWeaponsQualityItemBehavior": {
+"hash": "260fd72fd26a",
+"reads": [
+"DroneWeapons",
+"QualityTier"
+]
+},
+"ItemQualities.Items.DronesDropDynamite": {
+"hash": "0d80032779ac",
+"reads": [
+"DronesDropDynamite",
+"QualityTier"
+]
+},
+"ItemQualities.Items.DronesDropDynamiteDroneItemQualityItemBehavior": {
+"hash": "65fdee635e03",
+"reads": []
+},
+"ItemQualities.Items.DronesDropDynamiteQualityItemBehavior": {
+"hash": "4c9ab1b5cdb1",
+"reads": [
+"DronesDropDynamite"
+]
+},
+"ItemQualities.Items.Duplicator": {
+"hash": "2b75849bccc6",
+"reads": [
+"Duplicator"
+]
+},
+"ItemQualities.Items.DuplicatorQualityItemBehavior": {
+"hash": "abc078418cc8",
+"reads": [
+"Duplicator"
+]
+},
+"ItemQualities.Items.ElementalRingVoid": {
+"hash": "7832cddf2294",
+"reads": [
+"ElementalRingVoid"
+]
+},
+"ItemQualities.Items.ElementalRingVoidBlackHoleProjectileController": {
+"hash": "5bafc10befb7",
+"reads": [
+"ElementalRingVoid"
+]
+},
+"ItemQualities.Items.EnergizedOnEquipmentUse": {
+"hash": "27a8f5cd9127",
+"reads": [
+"EnergizedOnEquipmentUse"
+]
+},
+"ItemQualities.Items.EnergizedOnEquipmentUseItemBehavior": {
+"hash": "c976db7d01c7",
+"reads": [
+"EnergizedOnEquipmentUse"
+]
+},
+"ItemQualities.Items.EquipmentMagazineQualityItemBehavior": {
+"hash": "f70b0a9dcdfc",
+"reads": [
+"EquipmentMagazine"
+]
+},
+"ItemQualities.Items.EquipmentMagazineVoid": {
+"hash": "5e98ac7a844c",
+"reads": [
+"BoostDamageVoid",
+"EquipmentMagazineVoid"
+]
+},
+"ItemQualities.Items.ExecuteLowHealthElite": {
+"hash": "3076496456cd",
+"reads": []
+},
+"ItemQualities.Items.ExplodeOnDeath": {
+"hash": "3ea7e42d0bed",
+"reads": [
+"ExplodeOnDeath"
+]
+},
+"ItemQualities.Items.ExplodeOnDeathVoid": {
+"hash": "e5b39c6fdce1",
+"reads": [
+"ExplodeOnDeathVoid"
+]
+},
+"ItemQualities.Items.ExtraEquipment": {
+"hash": "dc33435e2446",
+"reads": [
+"ExtraEquipment"
+]
+},
+"ItemQualities.Items.ExtraEquipmentQualityItemBehavior": {
+"hash": "63af3c4b80da",
+"reads": [
+"ExtraEquipment",
+"QualityTier"
+]
+},
+"ItemQualities.Items.ExtraLife": {
+"hash": "fee9cab9f92a",
+"reads": [
+"ExtraLife",
+"ExtraLifeConsumed"
+]
+},
+"ItemQualities.Items.ExtraLifeVoid": {
+"hash": "70b6c3688724",
+"reads": [
+"ExtraLifeVoid",
+"ExtraLifeVoidConsumed"
+]
+},
+"ItemQualities.Items.ExtraShrineItem": {
+"hash": "5038d34a1da9",
+"reads": [
+"ExtraShrineItem"
+]
+},
+"ItemQualities.Items.ExtraStatsOnLevelUp": {
+"hash": "a51856db85c8",
+"reads": [
+"ExtraStatsOnLevelUp"
+]
+},
+"ItemQualities.Items.ExtraStatsOnLevelUpEffectAppendQualityInfo": {
+"hash": "bae390d661eb",
+"reads": []
+},
+"ItemQualities.Items.FallBoots": {
+"hash": "e3c7378873ba",
+"reads": [
+"FallBoots"
+]
+},
+"ItemQualities.Items.Feather": {
+"hash": "41b24d466ec6",
+"reads": [
+"Feather"
+]
+},
+"ItemQualities.Items.FeatherQualityItemBehavior": {
+"hash": "e5d9877994ea",
+"reads": [
+"Feather"
+]
+},
+"ItemQualities.Items.FireRing": {
+"hash": "ba9c0568dd10",
+"reads": []
+},
+"ItemQualities.Items.FireTornadoProjectileController": {
+"hash": "42cf3a3aded0",
+"reads": [
+"FireRing"
+]
+},
+"ItemQualities.Items.FireballsOnHit": {
+"hash": "760637141168",
+"reads": [
+"FireballsOnHit"
+]
+},
+"ItemQualities.Items.FireballsOnHitProjectileQualityController": {
+"hash": "db00997eefc4",
+"reads": []
+},
+"ItemQualities.Items.Firework": {
+"hash": "ff36fcfde183",
+"reads": [
+"Firework"
+]
+},
+"ItemQualities.Items.FireworkProjectileQualityController": {
+"hash": "55b1605dcfa0",
+"reads": []
+},
+"ItemQualities.Items.FlatHealth": {
+"hash": "c836c2d3df5a",
+"reads": [
+"FlatHealth"
+]
+},
+"ItemQualities.Items.FragileDamageBonus": {
+"hash": "4c1219fd05dd",
+"reads": [
+"FragileDamageBonus",
+"FragileDamageBonusConsumed"
+]
+},
+"ItemQualities.Items.FragileDamageBonusQualityItemBehavior": {
+"hash": "05f98c9a5466",
+"reads": [
+"FragileDamageBonus"
+]
+},
+"ItemQualities.Items.FreeChest": {
+"hash": "8ce63bb0428c",
+"reads": [
+"FreeChest"
+]
+},
+"ItemQualities.Items.GhostOnKill": {
+"hash": "301b577c4677",
+"reads": [
+"GhostOnKill"
+]
+},
+"ItemQualities.Items.GoldOnHurt": {
+"hash": "c14fdf8db3fe",
+"reads": [
+"GoldOnHurt"
+]
+},
+"ItemQualities.Items.GreaterWispOrb": {
+"hash": "124ac85e75e3",
+"reads": []
+},
+"ItemQualities.Items.HeadHunter": {
+"hash": "07310d3a4690",
+"reads": [
+"HeadHunter"
+]
+},
+"ItemQualities.Items.HealOnCritQualityItemBehavior": {
+"hash": "fa2991037c43",
+"reads": [
+"HealOnCrit"
+]
+},
+"ItemQualities.Items.HealWhileSafe": {
+"hash": "c719ed8cdb77",
+"reads": [
+"HealWhileSafe"
+]
+},
+"ItemQualities.Items.HealingPotion": {
+"hash": "406c015765ef",
+"reads": [
+"HealingPotion",
+"HealingPotionConsumed"
+]
+},
+"ItemQualities.Items.Hoof": {
+"hash": "67b194c39b02",
+"reads": [
+"Hoof"
+]
+},
+"ItemQualities.Items.IceRing": {
+"hash": "33d81673677f",
+"reads": [
+"IceRing"
+]
+},
+"ItemQualities.Items.Icicle": {
+"hash": "09c182a09b31",
+"reads": [
+"Icicle"
+]
+},
+"ItemQualities.Items.IgniteOnKillQualityItemBehavior": {
+"hash": "ace73a8c5015",
+"reads": [
+"IgniteOnKill"
+]
+},
+"ItemQualities.Items.ImmuneToDebuff": {
+"hash": "9c877aeeb73a",
+"reads": [
+"ImmuneToDebuff"
+]
+},
+"ItemQualities.Items.IncreaseDamageOnMultiKill": {
+"hash": "a1ad41d6a7d5",
+"reads": [
+"IncreaseDamageOnMultiKill"
+]
+},
+"ItemQualities.Items.IncreaseHealing": {
+"hash": "74e074fe8dbd",
+"reads": [
+"IncreaseHealing"
+]
+},
+"ItemQualities.Items.IncreaseHealingQualityBehavior": {
+"hash": "88b5acbfc49f",
+"reads": [
+"IncreaseHealing"
+]
+},
+"ItemQualities.Items.IncreasePrimaryDamage": {
+"hash": "5975c23eaa66",
+"reads": [
+"IncreasePrimaryDamage"
+]
+},
+"ItemQualities.Items.IncreasePrimaryDamageQualityDotZoneController": {
+"hash": "40399cdf6ebd",
+"reads": [
+"IncreasePrimaryDamage"
+]
+},
+"ItemQualities.Items.Infusion": {
+"hash": "e65760bee9a1",
+"reads": [
+"Infusion"
+]
+},
+"ItemQualities.Items.ItemDropChanceOnKill": {
+"hash": "ac3844703340",
+"reads": [
+"ItemDropChanceOnKill"
+]
+},
+"ItemQualities.Items.ItemHooks": {
+"hash": "0edfe6846b98",
+"reads": []
+},
+"ItemQualities.Items.JumpBoost": {
+"hash": "8958cfba9438",
+"reads": [
+"JumpBoost"
+]
+},
+"ItemQualities.Items.JumpDamageStrike": {
+"hash": "46ca05d4979f",
+"reads": [
+"JumpDamageStrike"
+]
+},
+"ItemQualities.Items.KillEliteFrenzy": {
+"hash": "1654157560db",
+"reads": [
+"KillEliteFrenzy"
+]
+},
+"ItemQualities.Items.KillEliteFrenzyQualityItemBehavior": {
+"hash": "9e4fc62f836a",
+"reads": [
+"KillEliteFrenzy"
+]
+},
+"ItemQualities.Items.KillOnTimer": {
+"hash": "9cd17e42b0cc",
+"reads": []
+},
+"ItemQualities.Items.KillOnTimerBehavior": {
+"hash": "a4829dd4e3d7",
+"reads": []
+},
+"ItemQualities.Items.KnockBackHitEnemies": {
+"hash": "b82d6d6c0e2a",
+"reads": [
+"KnockBackHitEnemies"
+]
+},
+"ItemQualities.Items.Knurl": {
+"hash": "112eee2f95f1",
+"reads": [
+"Knurl"
+]
+},
+"ItemQualities.Items.KnurlQualityItemBehavior": {
+"hash": "39f0b04fed00",
+"reads": [
+"Knurl"
+]
+},
+"ItemQualities.Items.LaserTurbine": {
+"hash": "a9fb32d28293",
+"reads": [
+"LaserTurbine"
+]
+},
+"ItemQualities.Items.LaserTurbineBombQualityController": {
+"hash": "5ecdfb4a56e6",
+"reads": []
+},
+"ItemQualities.Items.LightningStrikeOnHit": {
+"hash": "083de53be75b",
+"reads": [
+"LightningStrikeOnHit"
+]
+},
+"ItemQualities.Items.LowerPricedChests": {
+"hash": "354a4ea0791b",
+"reads": [
+"LowerPricedChests",
+"LowerPricedChestsConsumed"
+]
+},
+"ItemQualities.Items.Medkit": {
+"hash": "833ca522b4fb",
+"reads": [
+"Medkit"
+]
+},
+"ItemQualities.Items.MedkitHealingWardController": {
+"hash": "c234655ac2cd",
+"reads": []
+},
+"ItemQualities.Items.MeteorAttackOnHighDamage": {
+"hash": "075dcbee62fb",
+"reads": [
+"MeteorAttackOnHighDamage"
+]
+},
+"ItemQualities.Items.MinorConstructOnKill": {
+"hash": "99f00327e214",
+"reads": [
+"MinorConstructOnKill"
+]
+},
+"ItemQualities.Items.MinorConstructOnKillConstructItemQualityItemBehavior": {
+"hash": "de8e96062d2a",
+"reads": [
+"MinorConstructOnKillConstructItem"
+]
+},
+"ItemQualities.Items.MinorConstructOnKillQualityAttachmentController": {
+"hash": "55b4ac48158c",
+"reads": [
+"ConstructBubble",
+"MinorConstructOnKillConstructItem"
+]
+},
+"ItemQualities.Items.MinorConstructOnKillQualityItemBehavior": {
+"hash": "6cc17a2683d4",
+"reads": [
+"MinorConstructOnKill"
+]
+},
+"ItemQualities.Items.Missile": {
+"hash": "4f7c6336fe2f",
+"reads": [
+"Missile"
+]
+},
+"ItemQualities.Items.MissileVoid": {
+"hash": "686859533426",
+"reads": [
+"MissileVoid"
+]
+},
+"ItemQualities.Items.MoreMissile": {
+"hash": "83879550f184",
+"reads": [
+"MoreMissile"
+]
+},
+"ItemQualities.Items.MoreMissileQualityItemBehavior": {
+"hash": "f0aa747e82a9",
+"reads": [
+"MoreMissile"
+]
+},
+"ItemQualities.Items.MoveSpeedOnKill": {
+"hash": "748dc6da8884",
+"reads": [
+"MoveSpeedOnKill"
+]
+},
+"ItemQualities.Items.MoveSpeedOnKillQualityItemBehavior": {
+"hash": "2450b3907fea",
+"reads": [
+"MoveSpeedOnKill"
+]
+},
+"ItemQualities.Items.MushroomBubbleController": {
+"hash": "8904753da611",
+"reads": []
+},
+"ItemQualities.Items.MushroomQualityItemBehavior": {
+"hash": "c83fc68064c0",
+"reads": [
+"Mushroom"
+]
+},
+"ItemQualities.Items.MushroomVoidQualityItemBehavior": {
+"hash": "acbb31cfe96c",
+"reads": [
+"MushroomVoid"
+]
+},
+"ItemQualities.Items.NearbyDamageBonus": {
+"hash": "a6dabde74656",
+"reads": [
+"NearbyDamageBonus"
+]
+},
+"ItemQualities.Items.NovaOnHeal": {
+"hash": "42ed91116b07",
+"reads": [
+"NovaOnHeal"
+]
+},
+"ItemQualities.Items.NovaOnLowHealth": {
+"hash": "2ba6116e4091",
+"reads": [
+"NovaOnLowHealth"
+]
+},
+"ItemQualities.Items.NovaOnLowHealthQualityItemBehavior": {
+"hash": "fd0e247b5634",
+"reads": [
+"NovaOnLowHealth"
+]
+},
+"ItemQualities.Items.OutOfCombatArmor": {
+"hash": "f4afd3932845",
+"reads": [
+"OutOfCombatArmor"
+]
+},
+"ItemQualities.Items.ParentEgg": {
+"hash": "67cd89d7a9d7",
+"reads": [
+"ParentEgg"
+]
+},
+"ItemQualities.Items.PearlQualityItemBehavior": {
+"hash": "cbc9a6c0ae72",
+"reads": [
+"Pearl"
+]
+},
+"ItemQualities.Items.PermanentDebuffOnHit": {
+"hash": "d99fdf721e8b",
+"reads": [
+"PermanentDebuffOnHit"
+]
+},
+"ItemQualities.Items.PersonalShield": {
+"hash": "39ad4e585b9f",
+"reads": [
+"PersonalShield"
+]
+},
+"ItemQualities.Items.Phasing": {
+"hash": "d255bc9b99a9",
+"reads": [
+"Phasing"
+]
+},
+"ItemQualities.Items.PhysicsProjectile": {
+"hash": "a4a42d388d7e",
+"reads": []
+},
+"ItemQualities.Items.Plant": {
+"hash": "bb3c3c1a4876",
+"reads": [
+"Plant"
+]
+},
+"ItemQualities.Items.PrimarySkillShuriken": {
+"hash": "5145d494ae53",
+"reads": [
+"PrimarySkillShuriken"
+]
+},
+"ItemQualities.Items.QualityDroneWeaponsRandomEliteBehavior": {
+"hash": "8079b9643c0d",
+"reads": []
+},
+"ItemQualities.Items.QualityDuplicatorMinionInventoryController": {
+"hash": "12fa512dd662",
+"reads": []
+},
+"ItemQualities.Items.QualityInfusionOrb": {
+"hash": "5c3ba5b5f19c",
+"reads": []
+},
+"ItemQualities.Items.QualityItemBodyBehavior": {
+"hash": "44a57b418c71",
+"reads": []
+},
+"ItemQualities.Items.QualityTierItem": {
+"hash": "fc90cbb47b81",
+"reads": [
+"QualityTier"
+]
+},
+"ItemQualities.Items.QualityTierItemBodyBehavior": {
+"hash": "58a7db6e13da",
+"reads": [
+"QualityTier"
+]
+},
+"ItemQualities.Items.RandomEquipmentTrigger": {
+"hash": "62a56cc87d7e",
+"reads": [
+"RandomEquipmentTrigger"
+]
+},
+"ItemQualities.Items.RegeneratingScrap": {
+"hash": "424b5606f598",
+"reads": [
+"RegeneratingScrap",
+"RegeneratingScrapConsumed"
+]
+},
+"ItemQualities.Items.RoboBallBuddy": {
+"hash": "876730b1ead6",
+"reads": [
+"QualityTier",
+"RoboBallBuddy",
+"RoboBallBuddyItem"
+]
+},
+"ItemQualities.Items.RoboBallBuddyQualityItemBehavior": {
+"hash": "f9bfc1767bb0",
+"reads": [
+"QualityTier",
+"RoboBallBuddy",
+"RoboBallBuddyItem"
+]
+},
+"ItemQualities.Items.Scrap": {
+"hash": "2d9a773d6563",
+"reads": []
+},
+"ItemQualities.Items.SecondarySkillMagazineQualityItemBehavior": {
+"hash": "8d4995b09bf3",
+"reads": [
+"SecondarySkillMagazine"
+]
+},
+"ItemQualities.Items.Seed": {
+"hash": "6e3215724161",
+"reads": [
+"Seed"
+]
+},
+"ItemQualities.Items.SharedSuffering": {
+"hash": "24e00e762c1c",
+"reads": [
+"SharedSuffering"
+]
+},
+"ItemQualities.Items.SharedSufferingOrbController": {
+"hash": "37cffe49957f",
+"reads": [
+"SharedSuffering"
+]
+},
+"ItemQualities.Items.ShieldBooster": {
+"hash": "eb079737a2d5",
+"reads": [
+"ShieldBooster"
+]
+},
+"ItemQualities.Items.ShieldBoosterQualityItemBehavior": {
+"hash": "14680fd3010c",
+"reads": [
+"ShieldBooster"
+]
+},
+"ItemQualities.Items.ShinyPearl": {
+"hash": "7c8126c51069",
+"reads": [
+"ShinyPearl"
+]
+},
+"ItemQualities.Items.ShockDamageAura": {
+"hash": "538721366c87",
+"reads": [
+"ExtraLife",
+"ExtraLifeVoid",
+"HealingPotion",
+"LowerPricedChests",
+"ShockDamageAura",
+"TeleportOnLowHealth",
+"TreasureCache",
+"TreasureCacheVoid"
+]
+},
+"ItemQualities.Items.ShockNearby": {
+"hash": "0e7f2b0da1db",
+"reads": [
+"ShockNearby"
+]
+},
+"ItemQualities.Items.ShurikenProjectileController": {
+"hash": "41ed31f489bc",
+"reads": [
+"PrimarySkillShuriken"
+]
+},
+"ItemQualities.Items.SiphonOnLowHealthQualityItemBehavior": {
+"hash": "50678178d854",
+"reads": [
+"SiphonOnLowHealth"
+]
+},
+"ItemQualities.Items.SlowOnHit": {
+"hash": "b19f1fe67c0b",
+"reads": [
+"SlowOnHit"
+]
+},
+"ItemQualities.Items.SlowOnHitVoid": {
+"hash": "d290fe75d03e",
+"reads": [
+"SlowOnHitVoid"
+]
+},
+"ItemQualities.Items.SpeedBoostPickup": {
+"hash": "c97bda6e80e6",
+"reads": [
+"SpeedBoostPickup"
+]
+},
+"ItemQualities.Items.SpeedOnPickup": {
+"hash": "6c0939141b50",
+"reads": [
+"SpeedOnPickup"
+]
+},
+"ItemQualities.Items.SprintArmor": {
+"hash": "f65987f74c04",
+"reads": [
+"SprintArmor"
+]
+},
+"ItemQualities.Items.SprintArmorQualityItemBehavior": {
+"hash": "d4ba6dfd9e6c",
+"reads": [
+"SprintArmor"
+]
+},
+"ItemQualities.Items.SprintBonus": {
+"hash": "fbee6d0f88b4",
+"reads": [
+"SprintBonus"
+]
+},
+"ItemQualities.Items.SprintOutOfCombat": {
+"hash": "942ed389cf9e",
+"reads": [
+"SprintOutOfCombat"
+]
+},
+"ItemQualities.Items.SprintOutOfCombatQualityItemBehavior": {
+"hash": "12dc2e176a7d",
+"reads": [
+"SprintOutOfCombat"
+]
+},
+"ItemQualities.Items.SprintWisp": {
+"hash": "da1f9bea146a",
+"reads": [
+"SprintWisp"
+]
+},
+"ItemQualities.Items.Squid": {
+"hash": "074a87a83e1b",
+"reads": [
+"QualityTier",
+"Squid"
+]
+},
+"ItemQualities.Items.StickyBomb": {
+"hash": "2731a9c49bed",
+"reads": [
+"StickyBomb"
+]
+},
+"ItemQualities.Items.StickyBombProjectileQualityController": {
+"hash": "aabf56fa037e",
+"reads": []
+},
+"ItemQualities.Items.StrengthenBurn": {
+"hash": "a6aec02b4534",
+"reads": [
+"StrengthenBurn"
+]
+},
+"ItemQualities.Items.StunAndPierceProjectileController": {
+"hash": "76c401c8f834",
+"reads": [
+"StunAndPierce"
+]
+},
+"ItemQualities.Items.StunChanceOnHit": {
+"hash": "ab8d4642ac66",
+"reads": [
+"StunChanceOnHit"
+]
+},
+"ItemQualities.Items.Syringe": {
+"hash": "f4c275509626",
+"reads": [
+"Syringe"
+]
+},
+"ItemQualities.Items.TPHealingNova": {
+"hash": "2f39114cc6b8",
+"reads": []
+},
+"ItemQualities.Items.TPHealingNovaHoldoutZoneController": {
+"hash": "ed5d5f9ee30c",
+"reads": [
+"TPHealingNova"
+]
+},
+"ItemQualities.Items.Talisman": {
+"hash": "2bf170b1cd59",
+"reads": [
+"Talisman"
+]
+},
+"ItemQualities.Items.TeleportOnLowHealth": {
+"hash": "3c12141fba30",
+"reads": [
+"TeleportOnLowHealth",
+"TeleportOnLowHealthConsumed"
+]
+},
+"ItemQualities.Items.TeleportOnLowHealthQualityItemBehavior": {
+"hash": "2885eecf0a56",
+"reads": [
+"TeleportOnLowHealth"
+]
+},
+"ItemQualities.Items.Thorns": {
+"hash": "15350f05855d",
+"reads": [
+"Thorns"
+]
+},
+"ItemQualities.Items.TitanGoldDuringTP": {
+"hash": "d5df206ce3c2",
+"reads": [
+"TitanGoldDuringTP"
+]
+},
+"ItemQualities.Items.Tooth": {
+"hash": "8081aea9a0a3",
+"reads": [
+"Tooth"
+]
+},
+"ItemQualities.Items.TreasureCache": {
+"hash": "823a150b8dbb",
+"reads": [
+"TreasureCache"
+]
+},
+"ItemQualities.Items.TreasureCacheVoid": {
+"hash": "468f5a60d189",
+"reads": [
+"TreasureCacheVoid"
+]
+},
+"ItemQualities.Items.TreebotBuddy": {
+"hash": "d37ca762e6bd",
+"reads": []
+},
+"ItemQualities.Items.TreebotBuddyQualityItemBehavior": {
+"hash": "2127cd4b6e64",
+"reads": [
+"TreebotBuddy"
+]
+},
+"ItemQualities.Items.TriggerEnemyDebuffs": {
+"hash": "4c4dbeb52c0e",
+"reads": [
+"TriggerEnemyDebuffs"
+]
+},
+"ItemQualities.Items.UtilitySkillMagazineQualityItemBehavior": {
+"hash": "5083ec3f6c1f",
+"reads": [
+"UtilitySkillMagazine"
+]
+},
+"ItemQualities.Items.VoidMegaCrabItem": {
+"hash": "8114db1cc805",
+"reads": [
+"QualityTier",
+"VoidMegaCrabItem"
+]
+},
+"ItemQualities.Items.WarCryOnMultiKill": {
+"hash": "442cfec0028d",
+"reads": [
+"WarCryOnMultiKill"
+]
+},
+"ItemQualities.Items.WarCryOnMultiKillQualityItemBehavior": {
+"hash": "9c49d0ff9c1d",
+"reads": [
+"WarCryOnMultiKill"
+]
+},
+"ItemQualities.Items.WardOnLevel": {
+"hash": "4cb01f9dd5f7",
+"reads": [
+"WardOnLevel"
+]
+},
+"ItemQualities.Items.WardOnLevelGrowingBuff": {
+"hash": "ddd1b56e71ca",
+"reads": []
+},
+"ItemQualities.LanguageFolderHandler": {
+"hash": "a003e96d851f",
+"reads": []
+},
+"ItemQualities.LocalEffectOwnership": {
+"hash": "a1f7c988befb",
+"reads": []
+},
+"ItemQualities.Log": {
+"hash": "8c2b70519233",
+"reads": []
+},
+"ItemQualities.LogbookOrderFix": {
+"hash": "c0f39412fb44",
+"reads": []
+},
+"ItemQualities.MemoizedGetComponentCached`1": {
+"hash": "0642bccb2b45",
+"reads": []
+},
+"ItemQualities.MinionHooks": {
+"hash": "dd29b7165c84",
+"reads": []
+},
+"ItemQualities.ModCompatibility.ProperSaveCompat": {
+"hash": "24cf761380b6",
+"reads": []
+},
+"ItemQualities.ModCompatibility.RebindablesCompat": {
+"hash": "d4727416ebcf",
+"reads": []
+},
+"ItemQualities.ModCompatibility.TeamsAPICompat": {
+"hash": "6d8c7cc8a830",
+"reads": []
+},
+"ItemQualities.ModCompatibility.UmbralCompat": {
+"hash": "c802fdc161ec",
+"reads": []
+},
+"ItemQualities.NetworkPseudoParent": {
+"hash": "ead6edbf0ac0",
+"reads": []
+},
+"ItemQualities.Networking.GatewayPickupTeleportMessage": {
+"hash": "b39d35a537d3",
+"reads": []
+},
+"ItemQualities.Networking.NetworkMessageHandler": {
+"hash": "c1efb51c4928",
+"reads": []
+},
+"ItemQualities.Networking.NovaOnLowHealthClientBlastAttackMessage": {
+"hash": "7b4206c122e8",
+"reads": []
+},
+"ItemQualities.Networking.SetBuffCountMessage": {
+"hash": "c6fa69701930",
+"reads": []
+},
+"ItemQualities.NovaOnLowHealthDelayBlast": {
+"hash": "51a0f800a9e3",
+"reads": []
+},
+"ItemQualities.ObjectCollisionManager": {
+"hash": "9fd363ec4ee2",
+"reads": []
+},
+"ItemQualities.ObjectPurchaseContext": {
+"hash": "3609356d915b",
+"reads": []
+},
+"ItemQualities.ObjectiveEvents": {
+"hash": "d80796d63689",
+"reads": []
+},
+"ItemQualities.Orbs.BugOrb": {
+"hash": "b4f5bf92c84f",
+"reads": []
+},
+"ItemQualities.Orbs.HealingPotionOrb": {
+"hash": "3b0ba516d309",
+"reads": []
+},
+"ItemQualities.Orbs.ImmuneToDebuffOrb": {
+"hash": "75a507ea9055",
+"reads": []
+},
+"ItemQualities.Orbs.LightningUpgradeOrb": {
+"hash": "f8ee0cff8971",
+"reads": []
+},
+"ItemQualities.Orbs.SlugOrb": {
+"hash": "afc43a541591",
+"reads": []
+},
+"ItemQualities.Orbs.SteakOrb": {
+"hash": "a01db3306035",
+"reads": []
+},
+"ItemQualities.Orbs.VoidDeathOrb": {
+"hash": "ca774b201c9a",
+"reads": []
+},
+"ItemQualities.ParentEggSunHandler": {
+"hash": "367ded1418a0",
+"reads": []
+},
+"ItemQualities.ParryProjectileSkillDef": {
+"hash": "8b351e38c4c4",
+"reads": []
+},
+"ItemQualities.ParryStoredProjectileInfo": {
+"hash": "e8467b2c91f0",
+"reads": []
+},
+"ItemQualities.PickupHooks": {
+"hash": "4d0a4679bd97",
+"reads": []
+},
+"ItemQualities.PickupNotificationTransformationPatch": {
+"hash": "aff49885d432",
+"reads": []
+},
+"ItemQualities.PickupRollInfo": {
+"hash": "65020ef38e10",
+"reads": [
+"Clover"
+]
+},
+"ItemQualities.PositionIndicatorAttachment": {
+"hash": "7916fabd9ba7",
+"reads": []
+},
+"ItemQualities.PrayerBeadsIgnoreXp": {
+"hash": "3aa78649f5c9",
+"reads": []
+},
+"ItemQualities.ProcDamageModifier": {
+"hash": "001de13d6c8a",
+"reads": []
+},
+"ItemQualities.ProcTypes": {
+"hash": "38de4d472ac6",
+"reads": []
+},
+"ItemQualities.ProjectileHooks": {
+"hash": "8d430e72f0d4",
+"reads": []
+},
+"ItemQualities.ProjectileInstantiateDeployableOnImpact": {
+"hash": "6e5efe069c9f",
+"reads": []
+},
+"ItemQualities.QualityCatalog": {
+"hash": "bff37b7c7b2b",
+"reads": []
+},
+"ItemQualities.QualityCraftingHandler": {
+"hash": "c62291150728",
+"reads": []
+},
+"ItemQualities.QualityCritOnUseAttachment": {
+"hash": "3d7992944e9f",
+"reads": []
+},
+"ItemQualities.QualityItemDisplays": {
+"hash": "70b6d91894c6",
+"reads": []
+},
+"ItemQualities.QualityItemDropletEffectController": {
+"hash": "d4b9955f8dc7",
+"reads": []
+},
+"ItemQualities.QualityItemInventoryCopyHandler": {
+"hash": "a99dd83372f3",
+"reads": []
+},
+"ItemQualities.QualityItemOrderPatch": {
+"hash": "4261b2d04265",
+"reads": []
+},
+"ItemQualities.QualityPickupDisplayController": {
+"hash": "3ea7579033b0",
+"reads": []
+},
+"ItemQualities.QualityPickupDropTable": {
+"hash": "0effa74a55cb",
+"reads": []
+},
+"ItemQualities.QualityPickupTransmutationPatcher": {
+"hash": "2a6340d081e1",
+"reads": []
+},
+"ItemQualities.QualityScrapperController": {
+"hash": "5cb36e39e83f",
+"reads": []
+},
+"ItemQualities.QualityTempItemHandler": {
+"hash": "b1f42f775deb",
+"reads": []
+},
+"ItemQualities.QualityTierContext": {
+"hash": "fc9e67fdb43c",
+"reads": []
+},
+"ItemQualities.QualityTierDef": {
+"hash": "1a7667c4c7ac",
+"reads": []
+},
+"ItemQualities.RandomBugFlyMovement": {
+"hash": "83819ff0b9a9",
+"reads": []
+},
+"ItemQualities.RecyclableObject": {
+"hash": "91df9165344f",
+"reads": []
+},
+"ItemQualities.RecyclableObjectSearch": {
+"hash": "7c94ef55f383",
+"reads": []
+},
+"ItemQualities.RecyclableObjectSearchFilter": {
+"hash": "5ef9b951e86d",
+"reads": []
+},
+"ItemQualities.RecyclableObjectSearchSelector": {
+"hash": "a43172d1cfb9",
+"reads": []
+},
+"ItemQualities.RepeatCleanseAttachment": {
+"hash": "e84947d8a407",
+"reads": []
+},
+"ItemQualities.RepeatDeathEvent": {
+"hash": "7b94e6c79066",
+"reads": []
+},
+"ItemQualities.ResetMasterSuicideOnTimerOnRevive": {
+"hash": "eb288373c80c",
+"reads": []
+},
+"ItemQualities.RunExtraStatsHooks": {
+"hash": "fc8ca2d88c71",
+"reads": []
+},
+"ItemQualities.RunExtraStatsTracker": {
+"hash": "a0451056df62",
+"reads": []
+},
+"ItemQualities.SaveData.MasterIdentifier": {
+"hash": "83cb4f6b5db7",
+"reads": []
+},
+"ItemQualities.SaveData.MasterSaveData": {
+"hash": "2f277cab26c1",
+"reads": []
+},
+"ItemQualities.SaveData.SaveContainer": {
+"hash": "5ead09496129",
+"reads": []
+},
+"ItemQualities.SaveData.SaveManager": {
+"hash": "6079de0412c9",
+"reads": []
+},
+"ItemQualities.ScaleBeamBetweenTransforms": {
+"hash": "1fd7e7f5af19",
+"reads": []
+},
+"ItemQualities.ScaleProjectileGhostDurationsToLifetime": {
+"hash": "14cd19ef1ea7",
+"reads": []
+},
+"ItemQualities.Serialization.DeserializerContext": {
+"hash": "b14c5f66903c",
+"reads": []
+},
+"ItemQualities.Serialization.IBinarySerializable": {
+"hash": "db08cee245cb",
+"reads": []
+},
+"ItemQualities.Serialization.SerializationExtensions": {
+"hash": "243bb70766ce",
+"reads": []
+},
+"ItemQualities.Serialization.SerializerContext": {
+"hash": "a00be6bd3ecb",
+"reads": []
+},
+"ItemQualities.SetObjectOutputVolume": {
+"hash": "40c9b43b59a0",
+"reads": []
+},
+"ItemQualities.SetOrbEffectScaleFromEffectData": {
+"hash": "8f85f75074c4",
+"reads": []
+},
+"ItemQualities.ShaderProperties": {
+"hash": "9323fd9e600a",
+"reads": []
+},
+"ItemQualities.ShrineBossExtraStatsTracker": {
+"hash": "33ff9d0d343b",
+"reads": [
+"BarrageOnBoss"
+]
+},
+"ItemQualities.ShrineChanceExtraStatsTracker": {
+"hash": "f43ec68e7b65",
+"reads": [
+"ExtraShrineItem"
+]
+},
+"ItemQualities.SimplePlaySoundOnEnable": {
+"hash": "d4969626e3b8",
+"reads": []
+},
+"ItemQualities.SkillCooldownPickup": {
+"hash": "317ceedfcdad",
+"reads": []
+},
+"ItemQualities.SkillHooks": {
+"hash": "6cc2dbebc89e",
+"reads": []
+},
+"ItemQualities.SpawnUtils": {
+"hash": "496074d838bf",
+"reads": []
+},
+"ItemQualities.SpecificItemCostTransformationHooks": {
+"hash": "93a72da3956e",
+"reads": []
+},
+"ItemQualities.SpeedOnPickupBarrelInteraction": {
+"hash": "30eca48a32eb",
+"reads": [
+"SpeedOnPickup"
+]
+},
+"ItemQualities.SpeedOnPickupStatsPickup": {
+"hash": "22ffe9818b51",
+"reads": []
+},
+"ItemQualities.StoredInteractableInfo": {
+"hash": "82f4a843e954",
+"reads": []
+},
+"ItemQualities.TauntZone": {
+"hash": "f5d8377546a2",
+"reads": []
+},
+"ItemQualities.TeamObjectFilter": {
+"hash": "d45349b4384b",
+"reads": []
+},
+"ItemQualities.TeleportOnLowHealthOrbProjectileController": {
+"hash": "2e93ace7a944",
+"reads": [
+"TeleportOnLowHealth"
+]
+},
+"ItemQualities.TempItemQualityCounts": {
+"hash": "4f59735ae613",
+"reads": []
+},
+"ItemQualities.TemporaryHealth": {
+"hash": "7f1fe2b5d13d",
+"reads": []
+},
+"ItemQualities.TextSpriteHandler": {
+"hash": "97bd105a1c29",
+"reads": []
+},
+"ItemQualities.TimedChestQualityController": {
+"hash": "7fb8cbe96919",
+"reads": []
+},
+"ItemQualities.TinkerHooks": {
+"hash": "596844689710",
+"reads": []
+},
+"ItemQualities.TreebotUnlockableQualityController": {
+"hash": "98d41bbb5cfc",
+"reads": [
+"TreebotBuddy"
+]
+},
+"ItemQualities.UI.BossDamageBonusTickController": {
+"hash": "e6c5a0511391",
+"reads": []
+},
+"ItemQualities.UI.BossDamageBonusUI": {
+"hash": "ba89ec77e7ec",
+"reads": [
+"BossDamageBonus"
+]
+},
+"ItemQualities.UI.DuplicatorItemShareUIController": {
+"hash": "071af90d92f6",
+"reads": []
+},
+"ItemQualities.UI.MultiShopCardStoredInteractableDisplayController": {
+"hash": "15e2851b93bc",
+"reads": []
+},
+"ItemQualities.UI.ParryStoredProjectileDisplay": {
+"hash": "f31be29c5d36",
+"reads": []
+},
+"ItemQualities.UI.TooltipContext": {
+"hash": "3d848190af1d",
+"reads": []
+},
+"ItemQualities.UI.UIInstantiator": {
+"hash": "e553746ce2a9",
+"reads": []
+},
+"ItemQualities.UpdateTemporaryVisualEffectsHook": {
+"hash": "afc6ec6502b2",
+"reads": []
+},
+"ItemQualities.Utilities.AddressableUtil": {
+"hash": "8e5eb92aa89c",
+"reads": []
+},
+"ItemQualities.Utilities.BodyPortraitIconSpriteCache": {
+"hash": "af072d8ee5f3",
+"reads": []
+},
+"ItemQualities.Utilities.BossUtil": {
+"hash": "76330c515dc2",
+"reads": []
+},
+"ItemQualities.Utilities.CollectionComparer`1": {
+"hash": "200dd641aa5e",
+"reads": []
+},
+"ItemQualities.Utilities.CoroutineResultPool`1": {
+"hash": "9a73bad061f2",
+"reads": []
+},
+"ItemQualities.Utilities.CoroutineResult`1": {
+"hash": "ff505d23f262",
+"reads": []
+},
+"ItemQualities.Utilities.Empty`1": {
+"hash": "e9d53413df42",
+"reads": []
+},
+"ItemQualities.Utilities.EventUtils": {
+"hash": "6db4328a3045",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.AssetLoadExtensions": {
+"hash": "f75b79c869de",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.CharacterBodyExtensions": {
+"hash": "7cda90430cba",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.CollectionExtensions": {
+"hash": "3a9fb6bbb87e",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.DamageInfoExtensions": {
+"hash": "8db0ebe4597e",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.DictionaryExtensions": {
+"hash": "be454c46d8c8",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.EntityStateConfigurationExtensions": {
+"hash": "72a46e988623",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.EntityStateExtensions": {
+"hash": "3dba64f3f878",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.EquipmentExtensions": {
+"hash": "95d515dbe3c3",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.FileExtensions": {
+"hash": "504bd36a68e1",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.InventoryExtensions": {
+"hash": "d3dcd7a14c5c",
+"reads": [
+"RegeneratingScrap"
+]
+},
+"ItemQualities.Utilities.Extensions.ObjectExtensions": {
+"hash": "0764c699ecae",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.PatchExtensions": {
+"hash": "40712dcf26bf",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.PayCostResultsExtensions": {
+"hash": "b648994a82fe",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.ReflectionExtensions": {
+"hash": "9c007c9f5e2a",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.RuleExtensions": {
+"hash": "fca9e8200b9f",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.UniquePickupExtensions": {
+"hash": "6a8d2a87e6f9",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.UnityExtensions": {
+"hash": "7148c1ab1bd8",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.VectorExtensions": {
+"hash": "784373a74049",
+"reads": []
+},
+"ItemQualities.Utilities.Extensions.WeightedSelectionExtensions": {
+"hash": "0d6e3ec16043",
+"reads": []
+},
+"ItemQualities.Utilities.FileUtils": {
+"hash": "0c273f39da4c",
+"reads": []
+},
+"ItemQualities.Utilities.ItemQualityUtils": {
+"hash": "8231af8d151d",
+"reads": []
+},
+"ItemQualities.Utilities.MasterUtil": {
+"hash": "87402e1a3aa2",
+"reads": []
+},
+"ItemQualities.Utilities.MeshUtil": {
+"hash": "f201336f2fe6",
+"reads": []
+},
+"ItemQualities.Utilities.ReflectionUtil": {
+"hash": "dae66f8db0ca",
+"reads": []
+},
+"ItemQualities.Utilities.RollUtil": {
+"hash": "618c7d41fb07",
+"reads": []
+},
+"ItemQualities.Utilities.ScopedAsyncOperationHandle": {
+"hash": "9efe96fd1bfa",
+"reads": []
+},
+"ItemQualities.Utilities.ScopedAsyncOperationHandle`1": {
+"hash": "b4dff2083eb5",
+"reads": []
+},
+"ItemQualities.Utilities.TextureUtils": {
+"hash": "b680c734be9e",
+"reads": []
+},
+"ItemQualities.Utilities.UnityUtils": {
+"hash": "0490eb1b6407",
+"reads": []
+},
+"ItemQualities.Utilities.UnorderedCollectionComparer`2": {
+"hash": "b2867809a1e9",
+"reads": []
+},
+"ItemQualities.WeakPointTargetViewer": {
+"hash": "439677c64c52",
+"reads": []
+},
+"ItemQualities.WingsAnimator": {
+"hash": "ab6de2622327",
+"reads": []
+},
+"ItemQualityGroups": {
+"hash": "f01247613442",
+"reads": []
+},
+"LightningOrbQualityInfo": {
+"hash": "0ca8d17501a5",
+"reads": []
+},
+"List`1": {
+"hash": "4c7d8f0754d7",
+"reads": []
+},
+"LoadContentAsyncDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ManipulatorGroup": {
+"hash": "044dd08a3b1f",
+"reads": []
+},
+"MinibossController": {
+"hash": "c5af85f054bc",
+"reads": [
+"BossDamageBonus"
+]
+},
+"MinionInfo": {
+"hash": "bff62f6b6458",
+"reads": []
+},
+"MinionMemberDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ModifyDamageDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ModifyItemCostTransformationDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ModifyTempItemPickupDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"MoonBatteryMissionControllerEvents": {
+"hash": "e4d1cae5fa62",
+"reads": []
+},
+"NextElementUniform_List": {
+"hash": "47e5a59ff677",
+"reads": []
+},
+"OfType`1": {
+"hash": "15be03d04a87",
+"reads": []
+},
+"OnEquipmentActionPerformedDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"OnPickupEventDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ParallelCoroutineGroup": {
+"hash": "e9ddc2a1093b",
+"reads": []
+},
+"PatcherInfo": {
+"hash": "3ad78332ddce",
+"reads": []
+},
+"PatcherInfoNameComparer": {
+"hash": "d0c501abe3af",
+"reads": []
+},
+"PendingItemUpgrade": {
+"hash": "2a4ed4da284f",
+"reads": []
+},
+"ProjectileEventDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"PurchaseResults": {
+"hash": "609c6ea7f3fe",
+"reads": []
+},
+"QualityGroupBehaviorCollection": {
+"hash": "923c8a1fdc13",
+"reads": []
+},
+"QualityGroupBehaviorInfo": {
+"hash": "f3660023f8a4",
+"reads": []
+},
+"QualitySaleStarState": {
+"hash": "80d79d03cdd7",
+"reads": []
+},
+"QualityTiers": {
+"hash": "f68ccf5ad42a",
+"reads": []
+},
+"RoboBallBuddyInfo": {
+"hash": "e211088120c9",
+"reads": []
+},
+"RoboBallBuddyPrefabInfo": {
+"hash": "955972a38100",
+"reads": []
+},
+"SaveContainerBreadBox": {
+"hash": "4fc069bd3259",
+"reads": []
+},
+"SceneDirectorEventDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"SetDropPickupQualityTierDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"SetTransformedItemQualityDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"SharedSingleElementArray`1": {
+"hash": "e654b96a8a78",
+"reads": []
+},
+"ShooterObjectCollideFilter": {
+"hash": "7df8ed334ae9",
+"reads": []
+},
+"ShouldApplyBaseSlowOnHitDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ShouldAssignEffectMuzzleDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"ShouldSpawnAnotherGhostDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"SpawnCards": {
+"hash": "1f74b301b81a",
+"reads": []
+},
+"StartTimeComparer": {
+"hash": "770599ce20ae",
+"reads": []
+},
+"StaticCache`2": {
+"hash": "96b9f1ef4d16",
+"reads": []
+},
+"TMP_SpriteAssets": {
+"hash": "994415c2e2d2",
+"reads": []
+},
+"TargetInfo": {
+"hash": "41868c8b0d0d",
+"reads": []
+},
+"TemporaryHealthSourceEntry": {
+"hash": "eec9654a1625",
+"reads": []
+},
+"TitanQualityController": {
+"hash": "145e17e860a0",
+"reads": [
+"QualityTier",
+"TitanGoldDuringTP"
+]
+},
+"ToothOrbParameters": {
+"hash": "9f81c9d3b149",
+"reads": []
+},
+"TryCheckTargetRecyclableObjectIsRecyclableDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"TryConsumeQualityElixirsDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"TryConsumeQualityTransmittersDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"TryGetHighestQualityRegeneratingScrapSelectionDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"TryUpgradePickupQualityFromSaleStarsDelegate": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"TypedCache`1": {
+"hash": "270cba9d1431",
+"reads": []
+},
+"Unity.GeneratedNetworkCode": {
+"hash": "17f0075bc067",
+"reads": []
+},
+"UnityEventInterface": {
+"hash": "6ffded49ea71",
+"reads": []
+},
+"VisualRadiusHandler": {
+"hash": "9e7552339fe5",
+"reads": []
+},
+"VoidStageMissionControllerEvents": {
+"hash": "378bcf4b89ca",
+"reads": []
+},
+"WeightedSelection`1": {
+"hash": "4c0c2f73a2dc",
+"reads": []
+},
+"hook_Inventory_get_currentEquipmentIndex": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"hook_Inventory_get_nextSetEquipmentIndex": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"hook_Inventory_get_nextSlotEquipmentIndex": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"orig_Inventory_get_currentEquipmentIndex": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"orig_Inventory_get_nextSetEquipmentIndex": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"orig_Inventory_get_nextSlotEquipmentIndex": {
+"hash": "95da8ca6d8d0",
+"reads": []
+},
+"orig_TinkerableObjectAttributes_get_IsTinkerable": {
+"hash": "95da8ca6d8d0",
+"reads": []
+}
+},
+"text": {
+"EQUIPMENT_BFG_EPIC_DESC": "c3eea1562049",
+"EQUIPMENT_BFG_LEGENDARY_DESC": "78e21217a7bb",
+"EQUIPMENT_BFG_RARE_DESC": "b60fa0c269ae",
+"EQUIPMENT_BFG_UNCOMMON_DESC": "40ef01014aaf",
+"EQUIPMENT_BLACKHOLE_EPIC_DESC": "772d351ae02f",
+"EQUIPMENT_BLACKHOLE_LEGENDARY_DESC": "d33ecd2ffd84",
+"EQUIPMENT_BLACKHOLE_RARE_DESC": "99a406aa651e",
+"EQUIPMENT_BLACKHOLE_UNCOMMON_DESC": "405514635550",
+"EQUIPMENT_BOSSHUNTERCONSUMED_EPIC_DESC": "af3bafa98761",
+"EQUIPMENT_BOSSHUNTERCONSUMED_LEGENDARY_DESC": "46fdac45ef09",
+"EQUIPMENT_BOSSHUNTERCONSUMED_RARE_DESC": "c992c3d6b3f2",
+"EQUIPMENT_BOSSHUNTERCONSUMED_UNCOMMON_DESC": "859282a7525f",
+"EQUIPMENT_BOSSHUNTER_EPIC_DESC": "c1c1eebbd323",
+"EQUIPMENT_BOSSHUNTER_LEGENDARY_DESC": "11d51a2d77c0",
+"EQUIPMENT_BOSSHUNTER_RARE_DESC": "8278d75487ce",
+"EQUIPMENT_BOSSHUNTER_UNCOMMON_DESC": "81229bb078f2",
+"EQUIPMENT_CLEANSE_EPIC_DESC": "cd17da888eff",
+"EQUIPMENT_CLEANSE_LEGENDARY_DESC": "5878a99e1f1a",
+"EQUIPMENT_CLEANSE_RARE_DESC": "ff63af501127",
+"EQUIPMENT_CLEANSE_UNCOMMON_DESC": "aa79caaed100",
+"EQUIPMENT_COMMANDMISSILE_EPIC_DESC": "eeaadf5c8568",
+"EQUIPMENT_COMMANDMISSILE_LEGENDARY_DESC": "387f5a3a9f56",
+"EQUIPMENT_COMMANDMISSILE_RARE_DESC": "876d9c221b3c",
+"EQUIPMENT_COMMANDMISSILE_UNCOMMON_DESC": "a12da727ef1b",
+"EQUIPMENT_CRITONUSE_EPIC_DESC": "b40d2d45ad1e",
+"EQUIPMENT_CRITONUSE_LEGENDARY_DESC": "ff4665c33c49",
+"EQUIPMENT_CRITONUSE_RARE_DESC": "9680c177030e",
+"EQUIPMENT_CRITONUSE_UNCOMMON_DESC": "89ca1bf7c1ce",
+"EQUIPMENT_DEATHPROJECTILE_EPIC_DESC": "bbf63c92b39c",
+"EQUIPMENT_DEATHPROJECTILE_LEGENDARY_DESC": "f006998c1bb0",
+"EQUIPMENT_DEATHPROJECTILE_RARE_DESC": "48f4005b787d",
+"EQUIPMENT_DEATHPROJECTILE_UNCOMMON_DESC": "086f5481095a",
+"EQUIPMENT_DRONEBACKUP_EPIC_DESC": "beaffb757ebd",
+"EQUIPMENT_DRONEBACKUP_LEGENDARY_DESC": "071bb4c90cec",
+"EQUIPMENT_DRONEBACKUP_RARE_DESC": "e761acb91210",
+"EQUIPMENT_DRONEBACKUP_UNCOMMON_DESC": "c88636515729",
+"EQUIPMENT_FIREBALLDASH_EPIC_DESC": "8bf4818b87b5",
+"EQUIPMENT_FIREBALLDASH_LEGENDARY_DESC": "7ed881f8bd2c",
+"EQUIPMENT_FIREBALLDASH_RARE_DESC": "5fc0c23c8576",
+"EQUIPMENT_FIREBALLDASH_UNCOMMON_DESC": "f6ea8b4a700d",
+"EQUIPMENT_FRUIT_EPIC_DESC": "8ea2762aef5c",
+"EQUIPMENT_FRUIT_LEGENDARY_DESC": "7878520f665d",
+"EQUIPMENT_FRUIT_RARE_DESC": "7d67b69ba87b",
+"EQUIPMENT_FRUIT_UNCOMMON_DESC": "26535ebd9b36",
+"EQUIPMENT_GAINARMOR_EPIC_DESC": "268cd75bb357",
+"EQUIPMENT_GAINARMOR_LEGENDARY_DESC": "ba998dfb47a7",
+"EQUIPMENT_GAINARMOR_RARE_DESC": "d26ba1f37ee0",
+"EQUIPMENT_GAINARMOR_UNCOMMON_DESC": "6ec1a5d1cdc9",
+"EQUIPMENT_GATEWAY_EPIC_DESC": "88ac9c521460",
+"EQUIPMENT_GATEWAY_LEGENDARY_DESC": "4bdc2bd54564",
+"EQUIPMENT_GATEWAY_RARE_DESC": "61f16f8d1c89",
+"EQUIPMENT_GATEWAY_UNCOMMON_DESC": "1af428c19193",
+"EQUIPMENT_GOLDGAT_EPIC_DESC": "183f2696a522",
+"EQUIPMENT_GOLDGAT_LEGENDARY_DESC": "d3cbfea9e5ab",
+"EQUIPMENT_GOLDGAT_RARE_DESC": "55579ab4ec9d",
+"EQUIPMENT_GOLDGAT_UNCOMMON_DESC": "a9730b6a4f30",
+"EQUIPMENT_GUMMYCLONE_EPIC_DESC": "b1dce1d6fc03",
+"EQUIPMENT_GUMMYCLONE_LEGENDARY_DESC": "8ee39efbd108",
+"EQUIPMENT_GUMMYCLONE_RARE_DESC": "6faa1d786d6f",
+"EQUIPMENT_GUMMYCLONE_UNCOMMON_DESC": "370d7e025919",
+"EQUIPMENT_HEALANDREVIVECONSUMED_EPIC_DESC": "71f0f9bbe4f6",
+"EQUIPMENT_HEALANDREVIVECONSUMED_LEGENDARY_DESC": "da9cdea297cb",
+"EQUIPMENT_HEALANDREVIVECONSUMED_RARE_DESC": "7210a23828b0",
+"EQUIPMENT_HEALANDREVIVECONSUMED_UNCOMMON_DESC": "0cbe1299f9cd",
+"EQUIPMENT_HEALANDREVIVE_EPIC_DESC": "740e8a064fa5",
+"EQUIPMENT_HEALANDREVIVE_LEGENDARY_DESC": "eed61fba8bbc",
+"EQUIPMENT_HEALANDREVIVE_RARE_DESC": "0f130d706087",
+"EQUIPMENT_HEALANDREVIVE_UNCOMMON_DESC": "a018b58a309d",
+"EQUIPMENT_JETPACK_EPIC_DESC": "efa53380f5b4",
+"EQUIPMENT_JETPACK_LEGENDARY_DESC": "dea0654b6c88",
+"EQUIPMENT_JETPACK_RARE_DESC": "ad664e269d8d",
+"EQUIPMENT_JETPACK_UNCOMMON_DESC": "a19c4ff262a4",
+"EQUIPMENT_LIFESTEALONHIT_EPIC_DESC": "eaccdfd53e51",
+"EQUIPMENT_LIFESTEALONHIT_LEGENDARY_DESC": "c3209fd30e7c",
+"EQUIPMENT_LIFESTEALONHIT_RARE_DESC": "7f829efaf8ad",
+"EQUIPMENT_LIFESTEALONHIT_UNCOMMON_DESC": "540412ff966e",
+"EQUIPMENT_LIGHTNING_EPIC_DESC": "63fe69773b95",
+"EQUIPMENT_LIGHTNING_LEGENDARY_DESC": "aae76592e89f",
+"EQUIPMENT_LIGHTNING_RARE_DESC": "18026d97bf8b",
+"EQUIPMENT_LIGHTNING_UNCOMMON_DESC": "6b21271e146b",
+"EQUIPMENT_MOLOTOV_EPIC_DESC": "b3d5386ae1b8",
+"EQUIPMENT_MOLOTOV_LEGENDARY_DESC": "08385bddd79b",
+"EQUIPMENT_MOLOTOV_RARE_DESC": "49e214506c3d",
+"EQUIPMENT_MOLOTOV_UNCOMMON_DESC": "dbb3692bfd20",
+"EQUIPMENT_MULTISHOPCARD_EPIC_DESC": "07ded95854c6",
+"EQUIPMENT_MULTISHOPCARD_LEGENDARY_DESC": "fcd4390916c7",
+"EQUIPMENT_MULTISHOPCARD_RARE_DESC": "e234cf70a882",
+"EQUIPMENT_MULTISHOPCARD_UNCOMMON_DESC": "358ae1ab832f",
+"EQUIPMENT_PARRY_EPIC_DESC": "2abe3fe57484",
+"EQUIPMENT_PARRY_LEGENDARY_DESC": "232fd581f76d",
+"EQUIPMENT_PARRY_RARE_DESC": "469df2eb820d",
+"EQUIPMENT_PARRY_UNCOMMON_DESC": "2a412edb5868",
+"EQUIPMENT_PASSIVEHEALING_EPIC_DESC": "faa390f1875a",
+"EQUIPMENT_PASSIVEHEALING_LEGENDARY_DESC": "8649787fb1e5",
+"EQUIPMENT_PASSIVEHEALING_RARE_DESC": "76ce6e788164",
+"EQUIPMENT_PASSIVEHEALING_UNCOMMON_DESC": "b73137ae8f65",
+"EQUIPMENT_QUESTVOLATILEBATTERY_EPIC_DESC": "ddf4d226a192",
+"EQUIPMENT_QUESTVOLATILEBATTERY_LEGENDARY_DESC": "363cfdeb1150",
+"EQUIPMENT_QUESTVOLATILEBATTERY_RARE_DESC": "ad727731770d",
+"EQUIPMENT_QUESTVOLATILEBATTERY_UNCOMMON_DESC": "7eafc0886654",
+"EQUIPMENT_RECYCLE_EPIC_DESC": "507a5e143bac",
+"EQUIPMENT_RECYCLE_LEGENDARY_DESC": "b8a8c413c85f",
+"EQUIPMENT_RECYCLE_RARE_DESC": "85991411a17d",
+"EQUIPMENT_RECYCLE_UNCOMMON_DESC": "636215773924",
+"EQUIPMENT_SAW_EPIC_DESC": "d1e472c71918",
+"EQUIPMENT_SAW_LEGENDARY_DESC": "daacd7d721ab",
+"EQUIPMENT_SAW_RARE_DESC": "85f6e0f5eb75",
+"EQUIPMENT_SAW_UNCOMMON_DESC": "325bd38b207f",
+"EQUIPMENT_SCANNER_EPIC_DESC": "a6c98bfab6b6",
+"EQUIPMENT_SCANNER_LEGENDARY_DESC": "283a054e4974",
+"EQUIPMENT_SCANNER_RARE_DESC": "51b1bbcfd589",
+"EQUIPMENT_SCANNER_UNCOMMON_DESC": "7f9cfc75a71f",
+"EQUIPMENT_TEAMWARCRY_EPIC_DESC": "271f30de83f0",
+"EQUIPMENT_TEAMWARCRY_LEGENDARY_DESC": "c996a9d0178b",
+"EQUIPMENT_TEAMWARCRY_RARE_DESC": "735a60097eb6",
+"EQUIPMENT_TEAMWARCRY_UNCOMMON_DESC": "2d9088547bf2",
+"EQUIPMENT_VENDINGMACHINE_EPIC_DESC": "f51406a950d6",
+"EQUIPMENT_VENDINGMACHINE_LEGENDARY_DESC": "62d764388859",
+"EQUIPMENT_VENDINGMACHINE_RARE_DESC": "58ae7c30da5a",
+"EQUIPMENT_VENDINGMACHINE_UNCOMMON_DESC": "0fd9459b905a",
+"ITEM_ALIENHEAD_EPIC_DESC": "b94c6287947d",
+"ITEM_ALIENHEAD_LEGENDARY_DESC": "baea49642c25",
+"ITEM_ALIENHEAD_RARE_DESC": "703243f01f0a",
+"ITEM_ALIENHEAD_UNCOMMON_DESC": "19d72db9d3e7",
+"ITEM_ARMORPLATE_EPIC_DESC": "5c0669b7808c",
+"ITEM_ARMORPLATE_LEGENDARY_DESC": "545d84d82543",
+"ITEM_ARMORPLATE_RARE_DESC": "126fe661fd22",
+"ITEM_ARMORPLATE_UNCOMMON_DESC": "f3e25271f7ed",
+"ITEM_ARMORREDUCTIONONHIT_EPIC_DESC": "a4c46390e7f0",
+"ITEM_ARMORREDUCTIONONHIT_LEGENDARY_DESC": "d0046fb48451",
+"ITEM_ARMORREDUCTIONONHIT_RARE_DESC": "53ea12fb713e",
+"ITEM_ARMORREDUCTIONONHIT_UNCOMMON_DESC": "e4261f92f323",
+"ITEM_ATTACKSPEEDANDMOVESPEED_EPIC_DESC": "11284273db53",
+"ITEM_ATTACKSPEEDANDMOVESPEED_LEGENDARY_DESC": "2108618391a8",
+"ITEM_ATTACKSPEEDANDMOVESPEED_RARE_DESC": "bce5430d39d8",
+"ITEM_ATTACKSPEEDANDMOVESPEED_UNCOMMON_DESC": "8a5a25b7595d",
+"ITEM_ATTACKSPEEDONCRIT_EPIC_DESC": "5ac1cd61951d",
+"ITEM_ATTACKSPEEDONCRIT_LEGENDARY_DESC": "3162e5bd8d7b",
+"ITEM_ATTACKSPEEDONCRIT_RARE_DESC": "f45932e1925a",
+"ITEM_ATTACKSPEEDONCRIT_UNCOMMON_DESC": "422a71d30cb6",
+"ITEM_ATTACKSPEEDPERNEARBYALLYORENEMY_EPIC_DESC": "ca4827aacc2b",
+"ITEM_ATTACKSPEEDPERNEARBYALLYORENEMY_LEGENDARY_DESC": "dec9bd390025",
+"ITEM_ATTACKSPEEDPERNEARBYALLYORENEMY_RARE_DESC": "db37c75bd03b",
+"ITEM_ATTACKSPEEDPERNEARBYALLYORENEMY_UNCOMMON_DESC": "2907d45189d1",
+"ITEM_BANDOLIER_EPIC_DESC": "391674777218",
+"ITEM_BANDOLIER_LEGENDARY_DESC": "69aaa17af9d8",
+"ITEM_BANDOLIER_RARE_DESC": "0d2abf3511e5",
+"ITEM_BANDOLIER_UNCOMMON_DESC": "25a4e7a2bb40",
+"ITEM_BARRAGEONBOSS_EPIC_DESC": "1f58d1ed2fa7",
+"ITEM_BARRAGEONBOSS_LEGENDARY_DESC": "1f595467ac52",
+"ITEM_BARRAGEONBOSS_RARE_DESC": "8e5918203932",
+"ITEM_BARRAGEONBOSS_UNCOMMON_DESC": "8f9af8c86c15",
+"ITEM_BARRIERONCOOLDOWN_EPIC_DESC": "90ad661122db",
+"ITEM_BARRIERONCOOLDOWN_LEGENDARY_DESC": "cfac2960917f",
+"ITEM_BARRIERONCOOLDOWN_RARE_DESC": "37cb9cca7766",
+"ITEM_BARRIERONCOOLDOWN_UNCOMMON_DESC": "377b17901f52",
+"ITEM_BARRIERONKILL_EPIC_DESC": "1adac53637f4",
+"ITEM_BARRIERONKILL_LEGENDARY_DESC": "62a826bd9074",
+"ITEM_BARRIERONKILL_RARE_DESC": "2dd7befc45eb",
+"ITEM_BARRIERONKILL_UNCOMMON_DESC": "69436b8fb699",
+"ITEM_BARRIERONOVERHEAL_EPIC_DESC": "99c0632b070c",
+"ITEM_BARRIERONOVERHEAL_LEGENDARY_DESC": "489c90aab977",
+"ITEM_BARRIERONOVERHEAL_RARE_DESC": "ef27f480b8eb",
+"ITEM_BARRIERONOVERHEAL_UNCOMMON_DESC": "48a2b4c07162",
+"ITEM_BEARVOID_EPIC_DESC": "3ad4c9cdb7b4",
+"ITEM_BEARVOID_LEGENDARY_DESC": "8862f719e023",
+"ITEM_BEARVOID_RARE_DESC": "00741c5e26ab",
+"ITEM_BEARVOID_UNCOMMON_DESC": "a7c51377ba9a",
+"ITEM_BEAR_EPIC_DESC": "6e8ff2a472a7",
+"ITEM_BEAR_LEGENDARY_DESC": "2882697c0239",
+"ITEM_BEAR_RARE_DESC": "4377d9a6a0c3",
+"ITEM_BEAR_UNCOMMON_DESC": "8483b03f121d",
+"ITEM_BEETLEGLAND_EPIC_DESC": "99b87f037926",
+"ITEM_BEETLEGLAND_LEGENDARY_DESC": "9d03693b73a9",
+"ITEM_BEETLEGLAND_RARE_DESC": "375b3a794bbe",
+"ITEM_BEETLEGLAND_UNCOMMON_DESC": "8114a9eb7a45",
+"ITEM_BEHEMOTH_EPIC_DESC": "6bbed9477e9c",
+"ITEM_BEHEMOTH_LEGENDARY_DESC": "84317bfa011b",
+"ITEM_BEHEMOTH_RARE_DESC": "dd53bb1fcab7",
+"ITEM_BEHEMOTH_UNCOMMON_DESC": "52f70ca60b1d",
+"ITEM_BLEEDONHITANDEXPLODE_EPIC_DESC": "948fb02c07df",
+"ITEM_BLEEDONHITANDEXPLODE_LEGENDARY_DESC": "1b30f50776f2",
+"ITEM_BLEEDONHITANDEXPLODE_RARE_DESC": "6d2c92867ba5",
+"ITEM_BLEEDONHITANDEXPLODE_UNCOMMON_DESC": "e18258578c1b",
+"ITEM_BLEEDONHITVOID_EPIC_DESC": "9351d975e0cd",
+"ITEM_BLEEDONHITVOID_LEGENDARY_DESC": "78839d139402",
+"ITEM_BLEEDONHITVOID_RARE_DESC": "99ecdb891991",
+"ITEM_BLEEDONHITVOID_UNCOMMON_DESC": "8dd12f80e933",
+"ITEM_BLEEDONHIT_EPIC_DESC": "35c723a86434",
+"ITEM_BLEEDONHIT_LEGENDARY_DESC": "bfe6a45de833",
+"ITEM_BLEEDONHIT_RARE_DESC": "ee4fe9304da4",
+"ITEM_BLEEDONHIT_UNCOMMON_DESC": "a7c1a7bb97d3",
+"ITEM_BONUSGOLDPACKONKILL_EPIC_DESC": "016504c251c9",
+"ITEM_BONUSGOLDPACKONKILL_LEGENDARY_DESC": "819157edb1b0",
+"ITEM_BONUSGOLDPACKONKILL_RARE_DESC": "d10cc7204112",
+"ITEM_BONUSGOLDPACKONKILL_UNCOMMON_DESC": "9981f2f0c99a",
+"ITEM_BOOSTALLSTATS_EPIC_DESC": "a074e74bef79",
+"ITEM_BOOSTALLSTATS_LEGENDARY_DESC": "02117bff8345",
+"ITEM_BOOSTALLSTATS_RARE_DESC": "42d9b9ec29b3",
+"ITEM_BOOSTALLSTATS_UNCOMMON_DESC": "891465ea14da",
+"ITEM_BOSSDAMAGEBONUS_EPIC_DESC": "ecf42836a50f",
+"ITEM_BOSSDAMAGEBONUS_LEGENDARY_DESC": "36de95a5c181",
+"ITEM_BOSSDAMAGEBONUS_RARE_DESC": "1406f775dce7",
+"ITEM_BOSSDAMAGEBONUS_UNCOMMON_DESC": "3084a447d3a4",
+"ITEM_BOUNCENEARBY_EPIC_DESC": "9597ad889383",
+"ITEM_BOUNCENEARBY_LEGENDARY_DESC": "51a45a4a5537",
+"ITEM_BOUNCENEARBY_RARE_DESC": "8e09ecfcdd53",
+"ITEM_BOUNCENEARBY_UNCOMMON_DESC": "8a8889dbe277",
+"ITEM_CHAINLIGHTNINGVOID_EPIC_DESC": "485b17f52097",
+"ITEM_CHAINLIGHTNINGVOID_LEGENDARY_DESC": "607405285da2",
+"ITEM_CHAINLIGHTNINGVOID_RARE_DESC": "92a204944c1f",
+"ITEM_CHAINLIGHTNINGVOID_UNCOMMON_DESC": "d46773a40dbd",
+"ITEM_CHAINLIGHTNING_EPIC_DESC": "129df8bab615",
+"ITEM_CHAINLIGHTNING_LEGENDARY_DESC": "cca595632da9",
+"ITEM_CHAINLIGHTNING_RARE_DESC": "6c5c23ec4e58",
+"ITEM_CHAINLIGHTNING_UNCOMMON_DESC": "9fd962df3619",
+"ITEM_CLOVERVOID_EPIC_DESC": "c0be7177acd8",
+"ITEM_CLOVERVOID_LEGENDARY_DESC": "0132fd1e6e2a",
+"ITEM_CLOVERVOID_RARE_DESC": "e0da86ecc056",
+"ITEM_CLOVERVOID_UNCOMMON_DESC": "0a097c80fb87",
+"ITEM_CLOVER_EPIC_DESC": "fda180377a08",
+"ITEM_CLOVER_LEGENDARY_DESC": "1307a92483a0",
+"ITEM_CLOVER_RARE_DESC": "1de818b9dba1",
+"ITEM_CLOVER_UNCOMMON_DESC": "4a89caadda8e",
+"ITEM_CRITATLOWERELEVATION_EPIC_DESC": "38c11c200058",
+"ITEM_CRITATLOWERELEVATION_LEGENDARY_DESC": "a27e1ad7d0f1",
+"ITEM_CRITATLOWERELEVATION_RARE_DESC": "83115dfc414d",
+"ITEM_CRITATLOWERELEVATION_UNCOMMON_DESC": "27429ed2e051",
+"ITEM_CRITDAMAGE_EPIC_DESC": "abca61b1f0a4",
+"ITEM_CRITDAMAGE_LEGENDARY_DESC": "494d02c23fae",
+"ITEM_CRITDAMAGE_RARE_DESC": "20d6d8b677c7",
+"ITEM_CRITDAMAGE_UNCOMMON_DESC": "ed0e9f955dfe",
+"ITEM_CRITGLASSESVOID_EPIC_DESC": "8c1068ac703c",
+"ITEM_CRITGLASSESVOID_LEGENDARY_DESC": "0583ed57d13d",
+"ITEM_CRITGLASSESVOID_RARE_DESC": "e195bab720b6",
+"ITEM_CRITGLASSESVOID_UNCOMMON_DESC": "e4451d1859db",
+"ITEM_CRITGLASSES_EPIC_DESC": "34079a59a552",
+"ITEM_CRITGLASSES_LEGENDARY_DESC": "c568de86d2d2",
+"ITEM_CRITGLASSES_RARE_DESC": "4715338b3101",
+"ITEM_CRITGLASSES_UNCOMMON_DESC": "ad7f0f0cd89d",
+"ITEM_CROWBAR_EPIC_DESC": "b6322d22a047",
+"ITEM_CROWBAR_LEGENDARY_DESC": "1240a96b9b4c",
+"ITEM_CROWBAR_RARE_DESC": "8eb728d2c347",
+"ITEM_CROWBAR_UNCOMMON_DESC": "50c86866e633",
+"ITEM_DAGGER_EPIC_DESC": "3f184e0ff744",
+"ITEM_DAGGER_LEGENDARY_DESC": "3427f2066145",
+"ITEM_DAGGER_RARE_DESC": "f2574c02e5b0",
+"ITEM_DAGGER_UNCOMMON_DESC": "bfdd32cefd6a",
+"ITEM_DEATHMARK_EPIC_DESC": "53cbc5e6a3fc",
+"ITEM_DEATHMARK_LEGENDARY_DESC": "f3b91b515483",
+"ITEM_DEATHMARK_RARE_DESC": "072376aef843",
+"ITEM_DEATHMARK_UNCOMMON_DESC": "5d58ed53ba2b",
+"ITEM_DELAYEDDAMAGE_EPIC_DESC": "3047525736f8",
+"ITEM_DELAYEDDAMAGE_LEGENDARY_DESC": "ba09d336b997",
+"ITEM_DELAYEDDAMAGE_RARE_DESC": "ad73ca64736c",
+"ITEM_DELAYEDDAMAGE_UNCOMMON_DESC": "add042abac8f",
+"ITEM_DRONESDROPDYNAMITE_EPIC_DESC": "c99e3fc74991",
+"ITEM_DRONESDROPDYNAMITE_LEGENDARY_DESC": "86a36ec0c990",
+"ITEM_DRONESDROPDYNAMITE_RARE_DESC": "c3f417ef6890",
+"ITEM_DRONESDROPDYNAMITE_UNCOMMON_DESC": "ebd1bb96b912",
+"ITEM_DRONEWEAPONS_EPIC_DESC": "ddc745532362",
+"ITEM_DRONEWEAPONS_LEGENDARY_DESC": "39bd5150be76",
+"ITEM_DRONEWEAPONS_RARE_DESC": "85b084b0c61a",
+"ITEM_DRONEWEAPONS_UNCOMMON_DESC": "5e671a350a8d",
+"ITEM_DUPLICATOR_EPIC_DESC": "8e25d870df14",
+"ITEM_DUPLICATOR_LEGENDARY_DESC": "4e9ec890fa53",
+"ITEM_DUPLICATOR_RARE_DESC": "713e8c6bcf8c",
+"ITEM_DUPLICATOR_UNCOMMON_DESC": "09d275b0abdc",
+"ITEM_ELEMENTALRINGVOID_EPIC_DESC": "89241dfdee4d",
+"ITEM_ELEMENTALRINGVOID_LEGENDARY_DESC": "0bf3e9d7b229",
+"ITEM_ELEMENTALRINGVOID_RARE_DESC": "02b3ce0c8eaa",
+"ITEM_ELEMENTALRINGVOID_UNCOMMON_DESC": "8e0994875873",
+"ITEM_ENERGIZEDONEQUIPMENTUSE_EPIC_DESC": "f3a9260586e8",
+"ITEM_ENERGIZEDONEQUIPMENTUSE_LEGENDARY_DESC": "233352b8f0d7",
+"ITEM_ENERGIZEDONEQUIPMENTUSE_RARE_DESC": "127c82c948f7",
+"ITEM_ENERGIZEDONEQUIPMENTUSE_UNCOMMON_DESC": "48b10b416f93",
+"ITEM_EQUIPMENTMAGAZINEVOID_EPIC_DESC": "38eed7c9ea7a",
+"ITEM_EQUIPMENTMAGAZINEVOID_LEGENDARY_DESC": "7ef314f2d800",
+"ITEM_EQUIPMENTMAGAZINEVOID_RARE_DESC": "1941c91af49c",
+"ITEM_EQUIPMENTMAGAZINEVOID_UNCOMMON_DESC": "f899108f27b0",
+"ITEM_EQUIPMENTMAGAZINE_EPIC_DESC": "3818346c20aa",
+"ITEM_EQUIPMENTMAGAZINE_LEGENDARY_DESC": "7d5f681876d1",
+"ITEM_EQUIPMENTMAGAZINE_RARE_DESC": "28a377128de5",
+"ITEM_EQUIPMENTMAGAZINE_UNCOMMON_DESC": "457280c1b683",
+"ITEM_EXECUTELOWHEALTHELITE_EPIC_DESC": "592844dd57bc",
+"ITEM_EXECUTELOWHEALTHELITE_LEGENDARY_DESC": "b93025c3ff19",
+"ITEM_EXECUTELOWHEALTHELITE_RARE_DESC": "00d12a87ab6f",
+"ITEM_EXECUTELOWHEALTHELITE_UNCOMMON_DESC": "4d70b624347a",
+"ITEM_EXPLODEONDEATHVOID_EPIC_DESC": "c059f8dfa4ad",
+"ITEM_EXPLODEONDEATHVOID_LEGENDARY_DESC": "46cacdae07c9",
+"ITEM_EXPLODEONDEATHVOID_RARE_DESC": "1d5d98541692",
+"ITEM_EXPLODEONDEATHVOID_UNCOMMON_DESC": "476a47f71235",
+"ITEM_EXPLODEONDEATH_EPIC_DESC": "a5a2eb345837",
+"ITEM_EXPLODEONDEATH_LEGENDARY_DESC": "8220dde27893",
+"ITEM_EXPLODEONDEATH_RARE_DESC": "d092f9d1e2ed",
+"ITEM_EXPLODEONDEATH_UNCOMMON_DESC": "86138225715b",
+"ITEM_EXTRAEQUIPMENT_EPIC_DESC": "ad62b86941d9",
+"ITEM_EXTRAEQUIPMENT_LEGENDARY_DESC": "e6a9c21d1234",
+"ITEM_EXTRAEQUIPMENT_RARE_DESC": "caaec1601365",
+"ITEM_EXTRAEQUIPMENT_UNCOMMON_DESC": "e96ee5c60aea",
+"ITEM_EXTRALIFEVOID_EPIC_DESC": "1c9a52d65483",
+"ITEM_EXTRALIFEVOID_LEGENDARY_DESC": "52de57deb2da",
+"ITEM_EXTRALIFEVOID_RARE_DESC": "c437e3370aac",
+"ITEM_EXTRALIFEVOID_UNCOMMON_DESC": "9909409b3863",
+"ITEM_EXTRALIFE_EPIC_DESC": "ebea498d8fc4",
+"ITEM_EXTRALIFE_LEGENDARY_DESC": "e6a2d3c9d4a3",
+"ITEM_EXTRALIFE_RARE_DESC": "6c062f0cf2ce",
+"ITEM_EXTRALIFE_UNCOMMON_DESC": "e4ce04f9123e",
+"ITEM_EXTRASHRINEITEM_EPIC_DESC": "31aa9c904dc9",
+"ITEM_EXTRASHRINEITEM_LEGENDARY_DESC": "2cca9995ad79",
+"ITEM_EXTRASHRINEITEM_RARE_DESC": "d455f0a03bbb",
+"ITEM_EXTRASHRINEITEM_UNCOMMON_DESC": "062fdfc35d5f",
+"ITEM_EXTRASTATSONLEVELUP_EPIC_DESC": "a9d38abad84d",
+"ITEM_EXTRASTATSONLEVELUP_LEGENDARY_DESC": "82052b5160ae",
+"ITEM_EXTRASTATSONLEVELUP_RARE_DESC": "e76e304ed30b",
+"ITEM_EXTRASTATSONLEVELUP_UNCOMMON_DESC": "8e1de005ea9c",
+"ITEM_FALLBOOTS_EPIC_DESC": "0608a4f26eb2",
+"ITEM_FALLBOOTS_LEGENDARY_DESC": "35ad57fa9cf4",
+"ITEM_FALLBOOTS_RARE_DESC": "8a0c48cc0bbb",
+"ITEM_FALLBOOTS_UNCOMMON_DESC": "3fc019682cbd",
+"ITEM_FEATHER_EPIC_DESC": "0b2efd64ffa3",
+"ITEM_FEATHER_LEGENDARY_DESC": "36882b26e1ff",
+"ITEM_FEATHER_RARE_DESC": "2bc80330707a",
+"ITEM_FEATHER_UNCOMMON_DESC": "a63897d266c8",
+"ITEM_FIREBALLSONHIT_EPIC_DESC": "a4b95765c232",
+"ITEM_FIREBALLSONHIT_LEGENDARY_DESC": "6b839adbf4db",
+"ITEM_FIREBALLSONHIT_RARE_DESC": "6641603c2c3d",
+"ITEM_FIREBALLSONHIT_UNCOMMON_DESC": "ba1ffe136d14",
+"ITEM_FIRERING_EPIC_DESC": "835daac90be0",
+"ITEM_FIRERING_LEGENDARY_DESC": "9b96bde47911",
+"ITEM_FIRERING_RARE_DESC": "fea4ccbf172b",
+"ITEM_FIRERING_UNCOMMON_DESC": "af891698f1b0",
+"ITEM_FIREWORK_EPIC_DESC": "d70992f7d2cd",
+"ITEM_FIREWORK_LEGENDARY_DESC": "84823d38f285",
+"ITEM_FIREWORK_RARE_DESC": "79910442d29c",
+"ITEM_FIREWORK_UNCOMMON_DESC": "dde2bc7d6b24",
+"ITEM_FLATHEALTH_EPIC_DESC": "6ea87c4e4dba",
+"ITEM_FLATHEALTH_LEGENDARY_DESC": "6c873dfe8cb9",
+"ITEM_FLATHEALTH_RARE_DESC": "07c9a126251d",
+"ITEM_FLATHEALTH_UNCOMMON_DESC": "8067af74b848",
+"ITEM_FRAGILEDAMAGEBONUSCONSUMED_EPIC_DESC": "0b0c6f90d172",
+"ITEM_FRAGILEDAMAGEBONUSCONSUMED_LEGENDARY_DESC": "0b0c6f90d172",
+"ITEM_FRAGILEDAMAGEBONUSCONSUMED_RARE_DESC": "0b0c6f90d172",
+"ITEM_FRAGILEDAMAGEBONUSCONSUMED_UNCOMMON_DESC": "0b0c6f90d172",
+"ITEM_FRAGILEDAMAGEBONUS_EPIC_DESC": "7131221a319c",
+"ITEM_FRAGILEDAMAGEBONUS_LEGENDARY_DESC": "c84f2afaa891",
+"ITEM_FRAGILEDAMAGEBONUS_RARE_DESC": "10498d1b9537",
+"ITEM_FRAGILEDAMAGEBONUS_UNCOMMON_DESC": "834e54d727cc",
+"ITEM_FREECHEST_EPIC_DESC": "41039a95c450",
+"ITEM_FREECHEST_LEGENDARY_DESC": "b6a7c586bdbd",
+"ITEM_FREECHEST_RARE_DESC": "0024fe8e99d4",
+"ITEM_FREECHEST_UNCOMMON_DESC": "24950e23d216",
+"ITEM_GHOSTONKILL_EPIC_DESC": "93f2b4cba4d2",
+"ITEM_GHOSTONKILL_LEGENDARY_DESC": "170af05f3e15",
+"ITEM_GHOSTONKILL_RARE_DESC": "151d6408602c",
+"ITEM_GHOSTONKILL_UNCOMMON_DESC": "701d4e1452df",
+"ITEM_GOLDONHURT_EPIC_DESC": "6de118456613",
+"ITEM_GOLDONHURT_LEGENDARY_DESC": "690bbbf937f3",
+"ITEM_GOLDONHURT_RARE_DESC": "220d8aad9b68",
+"ITEM_GOLDONHURT_UNCOMMON_DESC": "ef1e716ea605",
+"ITEM_HEADHUNTER_EPIC_DESC": "f841c430fcbf",
+"ITEM_HEADHUNTER_LEGENDARY_DESC": "242e73762a67",
+"ITEM_HEADHUNTER_RARE_DESC": "dc1c3420e12f",
+"ITEM_HEADHUNTER_UNCOMMON_DESC": "505e1a6393e4",
+"ITEM_HEALINGPOTIONCONSUMED_EPIC_DESC": "faa9ab7e1471",
+"ITEM_HEALINGPOTIONCONSUMED_LEGENDARY_DESC": "27798b1f2771",
+"ITEM_HEALINGPOTIONCONSUMED_RARE_DESC": "7877227bff07",
+"ITEM_HEALINGPOTIONCONSUMED_UNCOMMON_DESC": "9b61fca62632",
+"ITEM_HEALINGPOTION_EPIC_DESC": "b6707ae0a206",
+"ITEM_HEALINGPOTION_LEGENDARY_DESC": "12444aaf6d01",
+"ITEM_HEALINGPOTION_RARE_DESC": "50227c615ac3",
+"ITEM_HEALINGPOTION_UNCOMMON_DESC": "70774bf2db7a",
+"ITEM_HEALONCRIT_EPIC_DESC": "3c1782f74969",
+"ITEM_HEALONCRIT_LEGENDARY_DESC": "2e803de23644",
+"ITEM_HEALONCRIT_RARE_DESC": "47e97941f3c2",
+"ITEM_HEALONCRIT_UNCOMMON_DESC": "bc33744ca39d",
+"ITEM_HEALWHILESAFE_EPIC_DESC": "1d993c8e2388",
+"ITEM_HEALWHILESAFE_LEGENDARY_DESC": "7eb35e445db6",
+"ITEM_HEALWHILESAFE_RARE_DESC": "78f4329a9450",
+"ITEM_HEALWHILESAFE_UNCOMMON_DESC": "9be2619fe3d6",
+"ITEM_HOOF_EPIC_DESC": "9779e7e590c7",
+"ITEM_HOOF_LEGENDARY_DESC": "50e54cd54a09",
+"ITEM_HOOF_RARE_DESC": "949a3e12f878",
+"ITEM_HOOF_UNCOMMON_DESC": "24103c9cb675",
+"ITEM_ICERING_EPIC_DESC": "5709c13164f8",
+"ITEM_ICERING_LEGENDARY_DESC": "a76ac1a64835",
+"ITEM_ICERING_RARE_DESC": "a58fafba0bf5",
+"ITEM_ICERING_UNCOMMON_DESC": "dca8ac1bf9d1",
+"ITEM_ICICLE_EPIC_DESC": "3e13eb878d35",
+"ITEM_ICICLE_LEGENDARY_DESC": "ca82427f08f9",
+"ITEM_ICICLE_RARE_DESC": "0546e1b3e522",
+"ITEM_ICICLE_UNCOMMON_DESC": "36e7641b2797",
+"ITEM_IGNITEONKILL_EPIC_DESC": "806e56605b9d",
+"ITEM_IGNITEONKILL_LEGENDARY_DESC": "dd2e4b3ad5ad",
+"ITEM_IGNITEONKILL_RARE_DESC": "39c7aec7dfc0",
+"ITEM_IGNITEONKILL_UNCOMMON_DESC": "674497f52809",
+"ITEM_IMMUNETODEBUFF_EPIC_DESC": "46cc1d2cfe14",
+"ITEM_IMMUNETODEBUFF_LEGENDARY_DESC": "8141f10c1699",
+"ITEM_IMMUNETODEBUFF_RARE_DESC": "facc010b3781",
+"ITEM_IMMUNETODEBUFF_UNCOMMON_DESC": "6b0cc7020014",
+"ITEM_INCREASEDAMAGEONMULTIKILL_EPIC_DESC": "eb91690a6675",
+"ITEM_INCREASEDAMAGEONMULTIKILL_LEGENDARY_DESC": "d32a532dfc47",
+"ITEM_INCREASEDAMAGEONMULTIKILL_RARE_DESC": "8d104fd71778",
+"ITEM_INCREASEDAMAGEONMULTIKILL_UNCOMMON_DESC": "75e7aea13dcd",
+"ITEM_INCREASEHEALING_EPIC_DESC": "46151bd9920f",
+"ITEM_INCREASEHEALING_LEGENDARY_DESC": "fbe5b817e40e",
+"ITEM_INCREASEHEALING_RARE_DESC": "9876ec97b607",
+"ITEM_INCREASEHEALING_UNCOMMON_DESC": "cd3a1f2ca079",
+"ITEM_INCREASEPRIMARYDAMAGE_EPIC_DESC": "1c3c94b08864",
+"ITEM_INCREASEPRIMARYDAMAGE_LEGENDARY_DESC": "84734567182d",
+"ITEM_INCREASEPRIMARYDAMAGE_RARE_DESC": "702afe1def4c",
+"ITEM_INCREASEPRIMARYDAMAGE_UNCOMMON_DESC": "2e0c11cac7f2",
+"ITEM_INFUSION_EPIC_DESC": "7de72c4137b0",
+"ITEM_INFUSION_LEGENDARY_DESC": "69e4af81e5cb",
+"ITEM_INFUSION_RARE_DESC": "29d200d14d2d",
+"ITEM_INFUSION_UNCOMMON_DESC": "0181676eb7ae",
+"ITEM_ITEMDROPCHANCEONKILL_EPIC_DESC": "8e42fa5c1600",
+"ITEM_ITEMDROPCHANCEONKILL_LEGENDARY_DESC": "b53ca73c46a0",
+"ITEM_ITEMDROPCHANCEONKILL_RARE_DESC": "d0ce95309650",
+"ITEM_ITEMDROPCHANCEONKILL_UNCOMMON_DESC": "efff5f97e112",
+"ITEM_JUMPBOOST_EPIC_DESC": "9beb69f50092",
+"ITEM_JUMPBOOST_LEGENDARY_DESC": "7f490883a164",
+"ITEM_JUMPBOOST_RARE_DESC": "53987250d207",
+"ITEM_JUMPBOOST_UNCOMMON_DESC": "11932e31b1ae",
+"ITEM_JUMPDAMAGESTRIKE_EPIC_DESC": "50a939b3114a",
+"ITEM_JUMPDAMAGESTRIKE_LEGENDARY_DESC": "5ffee930f8d5",
+"ITEM_JUMPDAMAGESTRIKE_RARE_DESC": "db65f0fa69c5",
+"ITEM_JUMPDAMAGESTRIKE_UNCOMMON_DESC": "3569aff7f711",
+"ITEM_KILLELITEFRENZY_EPIC_DESC": "941b2d7805b7",
+"ITEM_KILLELITEFRENZY_LEGENDARY_DESC": "7d18408c21d8",
+"ITEM_KILLELITEFRENZY_RARE_DESC": "6cb3d2835ab9",
+"ITEM_KILLELITEFRENZY_UNCOMMON_DESC": "8aeed33f6049",
+"ITEM_KNOCKBACKHITENEMIES_EPIC_DESC": "c0ae5115c06b",
+"ITEM_KNOCKBACKHITENEMIES_LEGENDARY_DESC": "935dbe10a5c1",
+"ITEM_KNOCKBACKHITENEMIES_RARE_DESC": "7cf7f432e299",
+"ITEM_KNOCKBACKHITENEMIES_UNCOMMON_DESC": "e3b7f5803e2a",
+"ITEM_KNURL_EPIC_DESC": "e62fa731e0b9",
+"ITEM_KNURL_LEGENDARY_DESC": "2321534e0ef7",
+"ITEM_KNURL_RARE_DESC": "35a74c338c5f",
+"ITEM_KNURL_UNCOMMON_DESC": "163388749306",
+"ITEM_LASERTURBINE_EPIC_DESC": "0758aadeb23f",
+"ITEM_LASERTURBINE_LEGENDARY_DESC": "2aa433c8c21a",
+"ITEM_LASERTURBINE_RARE_DESC": "4da8465cdcd4",
+"ITEM_LASERTURBINE_UNCOMMON_DESC": "447fa29bd4e4",
+"ITEM_LIGHTNINGSTRIKEONHIT_EPIC_DESC": "430dc0aff6ec",
+"ITEM_LIGHTNINGSTRIKEONHIT_LEGENDARY_DESC": "694cd1db25d7",
+"ITEM_LIGHTNINGSTRIKEONHIT_RARE_DESC": "d3adf2449395",
+"ITEM_LIGHTNINGSTRIKEONHIT_UNCOMMON_DESC": "cfc5d79e1ab2",
+"ITEM_LOWERPRICEDCHESTSCONSUMED_EPIC_DESC": "6562dfbafc67",
+"ITEM_LOWERPRICEDCHESTSCONSUMED_LEGENDARY_DESC": "8c97d608a8e9",
+"ITEM_LOWERPRICEDCHESTSCONSUMED_RARE_DESC": "b6280c1379d1",
+"ITEM_LOWERPRICEDCHESTSCONSUMED_UNCOMMON_DESC": "f6c22ad29250",
+"ITEM_LOWERPRICEDCHESTS_EPIC_DESC": "8451163ff0ca",
+"ITEM_LOWERPRICEDCHESTS_LEGENDARY_DESC": "cd396375d4db",
+"ITEM_LOWERPRICEDCHESTS_RARE_DESC": "648066d6e559",
+"ITEM_LOWERPRICEDCHESTS_UNCOMMON_DESC": "cc39131eaab4",
+"ITEM_MEDKIT_EPIC_DESC": "7babdb4055f6",
+"ITEM_MEDKIT_LEGENDARY_DESC": "71f3eda8afcc",
+"ITEM_MEDKIT_RARE_DESC": "7c04bf59f09e",
+"ITEM_MEDKIT_UNCOMMON_DESC": "0a6982746209",
+"ITEM_METEORATTACKONHIGHDAMAGE_EPIC_DESC": "cd601532d795",
+"ITEM_METEORATTACKONHIGHDAMAGE_LEGENDARY_DESC": "ff96542537b6",
+"ITEM_METEORATTACKONHIGHDAMAGE_RARE_DESC": "efa714f90dd2",
+"ITEM_METEORATTACKONHIGHDAMAGE_UNCOMMON_DESC": "45cd124aeb29",
+"ITEM_MINORCONSTRUCTONKILL_EPIC_DESC": "709a7b3abd54",
+"ITEM_MINORCONSTRUCTONKILL_LEGENDARY_DESC": "7cc611beb812",
+"ITEM_MINORCONSTRUCTONKILL_RARE_DESC": "745bc7648ba8",
+"ITEM_MINORCONSTRUCTONKILL_UNCOMMON_DESC": "eef121a76888",
+"ITEM_MISSILEVOID_EPIC_DESC": "f49683c79a75",
+"ITEM_MISSILEVOID_LEGENDARY_DESC": "838e47a72c0f",
+"ITEM_MISSILEVOID_RARE_DESC": "ed8c274039fd",
+"ITEM_MISSILEVOID_UNCOMMON_DESC": "16f873a49d5d",
+"ITEM_MISSILE_EPIC_DESC": "d3b6b3020bdd",
+"ITEM_MISSILE_LEGENDARY_DESC": "289c5d1f3270",
+"ITEM_MISSILE_RARE_DESC": "14b0c27b1f80",
+"ITEM_MISSILE_UNCOMMON_DESC": "9520d0dbc8e1",
+"ITEM_MOREMISSILE_EPIC_DESC": "fefc476d1b77",
+"ITEM_MOREMISSILE_LEGENDARY_DESC": "b7dcb06eeda7",
+"ITEM_MOREMISSILE_RARE_DESC": "ea349502edf9",
+"ITEM_MOREMISSILE_UNCOMMON_DESC": "91344e7742f3",
+"ITEM_MOVESPEEDONKILL_EPIC_DESC": "a5973e94f6d5",
+"ITEM_MOVESPEEDONKILL_LEGENDARY_DESC": "79f63aec0c90",
+"ITEM_MOVESPEEDONKILL_RARE_DESC": "e2239834f3d2",
+"ITEM_MOVESPEEDONKILL_UNCOMMON_DESC": "5d8d93c0a602",
+"ITEM_MUSHROOMVOID_EPIC_DESC": "f14c6ddc97f6",
+"ITEM_MUSHROOMVOID_LEGENDARY_DESC": "8439a7d49cd6",
+"ITEM_MUSHROOMVOID_RARE_DESC": "e15334b177d2",
+"ITEM_MUSHROOMVOID_UNCOMMON_DESC": "d28c573598f2",
+"ITEM_MUSHROOM_EPIC_DESC": "8d253a5e9818",
+"ITEM_MUSHROOM_LEGENDARY_DESC": "85e7b8281295",
+"ITEM_MUSHROOM_RARE_DESC": "71c9da5bae36",
+"ITEM_MUSHROOM_UNCOMMON_DESC": "99dcc5a07444",
+"ITEM_NEARBYDAMAGEBONUS_EPIC_DESC": "a6b76587e1a0",
+"ITEM_NEARBYDAMAGEBONUS_LEGENDARY_DESC": "fea9891d5d7b",
+"ITEM_NEARBYDAMAGEBONUS_RARE_DESC": "237ad5f05eb1",
+"ITEM_NEARBYDAMAGEBONUS_UNCOMMON_DESC": "353d873ebb77",
+"ITEM_NOVAONHEAL_EPIC_DESC": "a5462116c56d",
+"ITEM_NOVAONHEAL_LEGENDARY_DESC": "841aa7fcf555",
+"ITEM_NOVAONHEAL_RARE_DESC": "bab7c4b152f0",
+"ITEM_NOVAONHEAL_UNCOMMON_DESC": "b26e0c96bbb7",
+"ITEM_NOVAONLOWHEALTH_EPIC_DESC": "4a1ec1b33197",
+"ITEM_NOVAONLOWHEALTH_LEGENDARY_DESC": "e8dae8c135c4",
+"ITEM_NOVAONLOWHEALTH_RARE_DESC": "18c5c8c4c1c9",
+"ITEM_NOVAONLOWHEALTH_UNCOMMON_DESC": "2c76d404e92c",
+"ITEM_OUTOFCOMBATARMOR_EPIC_DESC": "b6ef03f36fdf",
+"ITEM_OUTOFCOMBATARMOR_LEGENDARY_DESC": "e6d89ef27366",
+"ITEM_OUTOFCOMBATARMOR_RARE_DESC": "862be30a8b04",
+"ITEM_OUTOFCOMBATARMOR_UNCOMMON_DESC": "dbd73d81c09d",
+"ITEM_PARENTEGG_EPIC_DESC": "2d79139ca1df",
+"ITEM_PARENTEGG_LEGENDARY_DESC": "2829bac4bfe1",
+"ITEM_PARENTEGG_RARE_DESC": "8ba79038f952",
+"ITEM_PARENTEGG_UNCOMMON_DESC": "0741e1e0ef1f",
+"ITEM_PEARL_EPIC_DESC": "95d47904a599",
+"ITEM_PEARL_LEGENDARY_DESC": "f37cc3f6660e",
+"ITEM_PEARL_RARE_DESC": "cd1e53ecfe8f",
+"ITEM_PEARL_UNCOMMON_DESC": "5c0bddcc7586",
+"ITEM_PERMANENTDEBUFFONHIT_EPIC_DESC": "ba4417bfebb6",
+"ITEM_PERMANENTDEBUFFONHIT_LEGENDARY_DESC": "361aebf8b2b4",
+"ITEM_PERMANENTDEBUFFONHIT_RARE_DESC": "0a91f092355f",
+"ITEM_PERMANENTDEBUFFONHIT_UNCOMMON_DESC": "ba1e22d34e71",
+"ITEM_PERSONALSHIELD_EPIC_DESC": "ba56783a9657",
+"ITEM_PERSONALSHIELD_LEGENDARY_DESC": "2c0c1dc94ca0",
+"ITEM_PERSONALSHIELD_RARE_DESC": "488cdcde064b",
+"ITEM_PERSONALSHIELD_UNCOMMON_DESC": "1b56a2ba8a8c",
+"ITEM_PHASING_EPIC_DESC": "b5be66b93430",
+"ITEM_PHASING_LEGENDARY_DESC": "ee4df5eecd8b",
+"ITEM_PHASING_RARE_DESC": "2d7395735557",
+"ITEM_PHASING_UNCOMMON_DESC": "aef4f110cec3",
+"ITEM_PHYSICSPROJECTILE_EPIC_DESC": "d69798f64ab9",
+"ITEM_PHYSICSPROJECTILE_LEGENDARY_DESC": "b6a2b97fcfe6",
+"ITEM_PHYSICSPROJECTILE_RARE_DESC": "1e8a5f5ed44e",
+"ITEM_PHYSICSPROJECTILE_UNCOMMON_DESC": "f85479ae456f",
+"ITEM_PLANT_EPIC_DESC": "315ebce7b032",
+"ITEM_PLANT_LEGENDARY_DESC": "95a9901c5590",
+"ITEM_PLANT_RARE_DESC": "f4e8e3294844",
+"ITEM_PLANT_UNCOMMON_DESC": "db58bc274e63",
+"ITEM_PRIMARYSKILLSHURIKEN_EPIC_DESC": "958b6401ba94",
+"ITEM_PRIMARYSKILLSHURIKEN_LEGENDARY_DESC": "c6b15e35de55",
+"ITEM_PRIMARYSKILLSHURIKEN_RARE_DESC": "742b0d7b1303",
+"ITEM_PRIMARYSKILLSHURIKEN_UNCOMMON_DESC": "b4cec329cb6d",
+"ITEM_RANDOMEQUIPMENTTRIGGER_EPIC_DESC": "9f93345209ed",
+"ITEM_RANDOMEQUIPMENTTRIGGER_LEGENDARY_DESC": "3f0632ab280e",
+"ITEM_RANDOMEQUIPMENTTRIGGER_RARE_DESC": "295bee685f95",
+"ITEM_RANDOMEQUIPMENTTRIGGER_UNCOMMON_DESC": "aeb8ef610bd0",
+"ITEM_REGENERATINGSCRAPCONSUMED_EPIC_DESC": "a6bbf1bd0a39",
+"ITEM_REGENERATINGSCRAPCONSUMED_LEGENDARY_DESC": "16fe6a605fa2",
+"ITEM_REGENERATINGSCRAPCONSUMED_RARE_DESC": "a29f82c013ae",
+"ITEM_REGENERATINGSCRAPCONSUMED_UNCOMMON_DESC": "ec2f32e4b94a",
+"ITEM_REGENERATINGSCRAP_EPIC_DESC": "abcdecb0f91b",
+"ITEM_REGENERATINGSCRAP_LEGENDARY_DESC": "f431939eb688",
+"ITEM_REGENERATINGSCRAP_RARE_DESC": "56c6d1585102",
+"ITEM_REGENERATINGSCRAP_UNCOMMON_DESC": "17af4422f9ff",
+"ITEM_ROBOBALLBUDDY_EPIC_DESC": "a201bca114a7",
+"ITEM_ROBOBALLBUDDY_LEGENDARY_DESC": "ad4a0ffc8769",
+"ITEM_ROBOBALLBUDDY_RARE_DESC": "0980fba59fc4",
+"ITEM_ROBOBALLBUDDY_UNCOMMON_DESC": "99efeb97ffca",
+"ITEM_SCRAP_QUALITY_DESC": "8bc6914d739b",
+"ITEM_SECONDARYSKILLMAGAZINE_EPIC_DESC": "9580c474ddeb",
+"ITEM_SECONDARYSKILLMAGAZINE_LEGENDARY_DESC": "5d4c2df27453",
+"ITEM_SECONDARYSKILLMAGAZINE_RARE_DESC": "42c1b87ff5c6",
+"ITEM_SECONDARYSKILLMAGAZINE_UNCOMMON_DESC": "aea022f063e5",
+"ITEM_SEED_EPIC_DESC": "110dd727cbda",
+"ITEM_SEED_LEGENDARY_DESC": "9bf35f9d2eb2",
+"ITEM_SEED_RARE_DESC": "0df9e3f51acf",
+"ITEM_SEED_UNCOMMON_DESC": "00b8fe508408",
+"ITEM_SHAREDSUFFERING_EPIC_DESC": "8121de3403f4",
+"ITEM_SHAREDSUFFERING_LEGENDARY_DESC": "ac56eef1868b",
+"ITEM_SHAREDSUFFERING_RARE_DESC": "e1cd5c5710e6",
+"ITEM_SHAREDSUFFERING_UNCOMMON_DESC": "dee2b83ab2ef",
+"ITEM_SHIELDBOOSTER_EPIC_DESC": "a6839b2380f7",
+"ITEM_SHIELDBOOSTER_LEGENDARY_DESC": "28fb1ad5940f",
+"ITEM_SHIELDBOOSTER_RARE_DESC": "3ff7c658c5a2",
+"ITEM_SHIELDBOOSTER_UNCOMMON_DESC": "b83f7e43f2b3",
+"ITEM_SHINYPEARL_EPIC_DESC": "4bb10b572737",
+"ITEM_SHINYPEARL_LEGENDARY_DESC": "1018f425c6f3",
+"ITEM_SHINYPEARL_RARE_DESC": "9a5ecc337a52",
+"ITEM_SHINYPEARL_UNCOMMON_DESC": "0da43f4930b8",
+"ITEM_SHOCKDAMAGEAURA_EPIC_DESC": "cbb8a5123777",
+"ITEM_SHOCKDAMAGEAURA_LEGENDARY_DESC": "91a4d667162a",
+"ITEM_SHOCKDAMAGEAURA_RARE_DESC": "b7914317c95a",
+"ITEM_SHOCKDAMAGEAURA_UNCOMMON_DESC": "8b71037b08b4",
+"ITEM_SHOCKNEARBY_EPIC_DESC": "94021a0c9a87",
+"ITEM_SHOCKNEARBY_LEGENDARY_DESC": "5173d459dba1",
+"ITEM_SHOCKNEARBY_RARE_DESC": "dac8be147dcc",
+"ITEM_SHOCKNEARBY_UNCOMMON_DESC": "0dab537ea4b3",
+"ITEM_SIPHONONLOWHEALTH_EPIC_DESC": "0afbb32abdb0",
+"ITEM_SIPHONONLOWHEALTH_LEGENDARY_DESC": "74a7275eb558",
+"ITEM_SIPHONONLOWHEALTH_RARE_DESC": "16573a9ce884",
+"ITEM_SIPHONONLOWHEALTH_UNCOMMON_DESC": "6302ee5ed14f",
+"ITEM_SLOWONHITVOID_EPIC_DESC": "bcc70fbe5f4a",
+"ITEM_SLOWONHITVOID_LEGENDARY_DESC": "fbd4ac405fb5",
+"ITEM_SLOWONHITVOID_RARE_DESC": "bf7343d1d8d3",
+"ITEM_SLOWONHITVOID_UNCOMMON_DESC": "5df16478a6fb",
+"ITEM_SLOWONHIT_EPIC_DESC": "47c7934fbade",
+"ITEM_SLOWONHIT_LEGENDARY_DESC": "a1d7f2b1e02c",
+"ITEM_SLOWONHIT_RARE_DESC": "c571fa1e92da",
+"ITEM_SLOWONHIT_UNCOMMON_DESC": "0f2b3c110803",
+"ITEM_SPEEDBOOSTPICKUP_EPIC_DESC": "15f724ab57ed",
+"ITEM_SPEEDBOOSTPICKUP_LEGENDARY_DESC": "ed4d9f8fe983",
+"ITEM_SPEEDBOOSTPICKUP_RARE_DESC": "44c8d4db3491",
+"ITEM_SPEEDBOOSTPICKUP_UNCOMMON_DESC": "bcaf97e9532a",
+"ITEM_SPEEDONPICKUP_EPIC_DESC": "54c10b3262a9",
+"ITEM_SPEEDONPICKUP_LEGENDARY_DESC": "4963ebd5855d",
+"ITEM_SPEEDONPICKUP_RARE_DESC": "ee85655faefc",
+"ITEM_SPEEDONPICKUP_UNCOMMON_DESC": "ce4d55d57b02",
+"ITEM_SPRINTARMOR_EPIC_DESC": "e8c44d35af10",
+"ITEM_SPRINTARMOR_LEGENDARY_DESC": "4ca34f482210",
+"ITEM_SPRINTARMOR_RARE_DESC": "1a5501f36eb1",
+"ITEM_SPRINTARMOR_UNCOMMON_DESC": "f0b288caa40a",
+"ITEM_SPRINTBONUS_EPIC_DESC": "af7640eaf778",
+"ITEM_SPRINTBONUS_LEGENDARY_DESC": "c1913b00459f",
+"ITEM_SPRINTBONUS_RARE_DESC": "b921a2cf8ab0",
+"ITEM_SPRINTBONUS_UNCOMMON_DESC": "26ba1b4089c6",
+"ITEM_SPRINTOUTOFCOMBAT_EPIC_DESC": "8d55836138eb",
+"ITEM_SPRINTOUTOFCOMBAT_LEGENDARY_DESC": "f166b223655e",
+"ITEM_SPRINTOUTOFCOMBAT_RARE_DESC": "a59fe6426686",
+"ITEM_SPRINTOUTOFCOMBAT_UNCOMMON_DESC": "f062af34d9ca",
+"ITEM_SPRINTWISP_EPIC_DESC": "c54234eafdb0",
+"ITEM_SPRINTWISP_LEGENDARY_DESC": "b687981f4d70",
+"ITEM_SPRINTWISP_RARE_DESC": "3aee49414342",
+"ITEM_SPRINTWISP_UNCOMMON_DESC": "0df134c625ee",
+"ITEM_SQUID_EPIC_DESC": "c02550db4163",
+"ITEM_SQUID_LEGENDARY_DESC": "70ef2aafa150",
+"ITEM_SQUID_RARE_DESC": "8e939bb9fff1",
+"ITEM_SQUID_UNCOMMON_DESC": "45de1cd483bf",
+"ITEM_STICKYBOMB_EPIC_DESC": "1e41153fbc67",
+"ITEM_STICKYBOMB_LEGENDARY_DESC": "1f9cba506518",
+"ITEM_STICKYBOMB_RARE_DESC": "b7d5d116a6d0",
+"ITEM_STICKYBOMB_UNCOMMON_DESC": "4e7b31aea122",
+"ITEM_STRENGTHENBURN_EPIC_DESC": "0f0b8d38fc01",
+"ITEM_STRENGTHENBURN_LEGENDARY_DESC": "908f7f419fa9",
+"ITEM_STRENGTHENBURN_RARE_DESC": "1119ee8a96d0",
+"ITEM_STRENGTHENBURN_UNCOMMON_DESC": "88d453bafcd3",
+"ITEM_STUNANDPIERCE_EPIC_DESC": "bf1a49f5636d",
+"ITEM_STUNANDPIERCE_LEGENDARY_DESC": "12885c057019",
+"ITEM_STUNANDPIERCE_RARE_DESC": "0d1e8910b442",
+"ITEM_STUNANDPIERCE_UNCOMMON_DESC": "3cf0832df0fd",
+"ITEM_STUNCHANCEONHIT_EPIC_DESC": "cf33388bd3f6",
+"ITEM_STUNCHANCEONHIT_LEGENDARY_DESC": "60abf05e0f98",
+"ITEM_STUNCHANCEONHIT_RARE_DESC": "8a6cacba62f7",
+"ITEM_STUNCHANCEONHIT_UNCOMMON_DESC": "8ece38d5bb12",
+"ITEM_SYRINGE_EPIC_DESC": "c9df1a9cca1f",
+"ITEM_SYRINGE_LEGENDARY_DESC": "7532adeb78b3",
+"ITEM_SYRINGE_RARE_DESC": "17f50c5af812",
+"ITEM_SYRINGE_UNCOMMON_DESC": "c7efb2bd30b3",
+"ITEM_TALISMAN_EPIC_DESC": "a9f63d8c95fe",
+"ITEM_TALISMAN_LEGENDARY_DESC": "4cb7176e81ea",
+"ITEM_TALISMAN_RARE_DESC": "7866467e0221",
+"ITEM_TALISMAN_UNCOMMON_DESC": "3e824b7143ec",
+"ITEM_TELEPORTONLOWHEALTHCONSUMED_EPIC_DESC": "bf7dd43c8ef6",
+"ITEM_TELEPORTONLOWHEALTHCONSUMED_LEGENDARY_DESC": "cf7557aff375",
+"ITEM_TELEPORTONLOWHEALTHCONSUMED_RARE_DESC": "ad0af53560e4",
+"ITEM_TELEPORTONLOWHEALTHCONSUMED_UNCOMMON_DESC": "3a4320b4840d",
+"ITEM_TELEPORTONLOWHEALTH_EPIC_DESC": "9b7f894d2507",
+"ITEM_TELEPORTONLOWHEALTH_LEGENDARY_DESC": "f0758a23aa67",
+"ITEM_TELEPORTONLOWHEALTH_RARE_DESC": "30c8a044042a",
+"ITEM_TELEPORTONLOWHEALTH_UNCOMMON_DESC": "7865d5cf8537",
+"ITEM_THORNS_EPIC_DESC": "dc629ba13dab",
+"ITEM_THORNS_LEGENDARY_DESC": "f4f007062280",
+"ITEM_THORNS_RARE_DESC": "b069ebc8c8ab",
+"ITEM_THORNS_UNCOMMON_DESC": "33e3fe091f3f",
+"ITEM_TITANGOLDDURINGTP_EPIC_DESC": "f4ce3bbff643",
+"ITEM_TITANGOLDDURINGTP_LEGENDARY_DESC": "72adb35a482c",
+"ITEM_TITANGOLDDURINGTP_RARE_DESC": "ef435fb8a14a",
+"ITEM_TITANGOLDDURINGTP_UNCOMMON_DESC": "da17dccc1046",
+"ITEM_TOOTH_EPIC_DESC": "b33a12a01ac4",
+"ITEM_TOOTH_LEGENDARY_DESC": "b0b627ee91e1",
+"ITEM_TOOTH_RARE_DESC": "514b27193826",
+"ITEM_TOOTH_UNCOMMON_DESC": "a141c912d4fd",
+"ITEM_TPHEALINGNOVA_EPIC_DESC": "44563a0b35af",
+"ITEM_TPHEALINGNOVA_LEGENDARY_DESC": "b3393b9e6165",
+"ITEM_TPHEALINGNOVA_RARE_DESC": "ad185c31bc75",
+"ITEM_TPHEALINGNOVA_UNCOMMON_DESC": "d5b6013dbda1",
+"ITEM_TREASURECACHEVOID_EPIC_DESC": "923f22946b66",
+"ITEM_TREASURECACHEVOID_LEGENDARY_DESC": "06bb28ea05cf",
+"ITEM_TREASURECACHEVOID_RARE_DESC": "89ec7e10092d",
+"ITEM_TREASURECACHEVOID_UNCOMMON_DESC": "bf4275f060a7",
+"ITEM_TREASURECACHE_EPIC_DESC": "4a1912d0249f",
+"ITEM_TREASURECACHE_LEGENDARY_DESC": "5896434ec14c",
+"ITEM_TREASURECACHE_RARE_DESC": "e8cec4b468ba",
+"ITEM_TREASURECACHE_UNCOMMON_DESC": "8315e94ef373",
+"ITEM_TRIGGERENEMYDEBUFFS_EPIC_DESC": "434dd240bcc9",
+"ITEM_TRIGGERENEMYDEBUFFS_LEGENDARY_DESC": "85d370ab8045",
+"ITEM_TRIGGERENEMYDEBUFFS_RARE_DESC": "685d1c6003e2",
+"ITEM_TRIGGERENEMYDEBUFFS_UNCOMMON_DESC": "569ceed1dbd1",
+"ITEM_UTILITYSKILLMAGAZINE_EPIC_DESC": "c1c4a03cd08b",
+"ITEM_UTILITYSKILLMAGAZINE_LEGENDARY_DESC": "34d6a3102594",
+"ITEM_UTILITYSKILLMAGAZINE_RARE_DESC": "2a2331198eaf",
+"ITEM_UTILITYSKILLMAGAZINE_UNCOMMON_DESC": "c5c7cd231625",
+"ITEM_VOIDMEGACRABITEM_EPIC_DESC": "4304dafe0beb",
+"ITEM_VOIDMEGACRABITEM_LEGENDARY_DESC": "7d2f2e2c23c8",
+"ITEM_VOIDMEGACRABITEM_RARE_DESC": "f18cdbef4796",
+"ITEM_VOIDMEGACRABITEM_UNCOMMON_DESC": "4c02671ad9ab",
+"ITEM_WARCRYONMULTIKILL_EPIC_DESC": "0297e3e66269",
+"ITEM_WARCRYONMULTIKILL_LEGENDARY_DESC": "99ad10958622",
+"ITEM_WARCRYONMULTIKILL_RARE_DESC": "e5cc5f8050bb",
+"ITEM_WARCRYONMULTIKILL_UNCOMMON_DESC": "d93d63331dcf",
+"ITEM_WARDONLEVEL_EPIC_DESC": "aa2f9bd36e43",
+"ITEM_WARDONLEVEL_LEGENDARY_DESC": "9bda1c11aa8d",
+"ITEM_WARDONLEVEL_RARE_DESC": "7009eb0df23c",
+"ITEM_WARDONLEVEL_UNCOMMON_DESC": "bb81d4ea931e"
+}
+}

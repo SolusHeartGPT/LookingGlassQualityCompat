@@ -1,0 +1,1416 @@
+{
+ "BleedOnHit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Bleed damage increase: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Bandolier": [
+  {
+   "desc": "<sprite name=\"Quality\"> Extra skill charges chance: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  },
+  {
+   "desc": "<sprite name=\"Quality\"> Extra skill charges on proc: ",
+   "vt": "Utility",
+   "un": "Number",
+   "v": [
+    3.0,
+    6.0,
+    10.0,
+    15.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "AlienHead": [
+  {
+   "desc": "<sprite name=\"Quality\"> Cooldown refund chance on kill: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    15.0,
+    35.0,
+    75.0,
+    100.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "AttackSpeedAndMoveSpeed": [
+  {
+   "desc": "<sprite name=\"Quality\"> AS or MS bonus (lower stat): ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.4,
+    0.6
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BarrierOnKill": [
+  {
+   "desc": "<sprite name=\"Quality\"> Barrier decay reduction: ",
+   "vt": "ItemStatsDef.ValueType.Utility",
+   "un": "ItemStatsDef.MeasurementUnits.Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.5,
+    0.75
+   ],
+   "scale": 100.0,
+   "decay": true,
+   "highest": false
+  }
+ ],
+ "BarrierOnOverHeal": [
+  {
+   "desc": "<sprite name=\"Quality\"> Armor while barrier active: ",
+   "vt": "Armor",
+   "un": "Number",
+   "v": [
+    20.0,
+    50.0,
+    80.0,
+    100.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Behemoth": [
+  {
+   "desc": "<sprite name=\"Quality\"> Explosion proc coefficient: ",
+   "vt": "Damage",
+   "un": "ProcCoeff",
+   "v": [
+    0.1,
+    0.3,
+    0.7,
+    0.9
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ArmorPlate": [
+  {
+   "desc": "<sprite name=\"Quality\"> Armor buff duration (after 15 hits): ",
+   "vt": "Armor",
+   "un": "Seconds",
+   "v": [
+    3.0,
+    6.0,
+    9.0,
+    12.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "CritGlasses": [
+  {
+   "desc": "<sprite name=\"Quality\"> Crit damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.15,
+    0.3,
+    0.8,
+    1.2
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Hoof": [
+  {
+   "desc": "<sprite name=\"Quality\"> Extra MS (over base Hoof): ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.11,
+    0.26,
+    0.46,
+    0.61
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Syringe": [
+  {
+   "desc": "<sprite name=\"Quality\"> Extra AS (over base Syringe): ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.15,
+    0.45,
+    0.9,
+    1.35
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "FragileDamageBonus": [
+  {
+   "desc": "<sprite name=\"Quality\"> Damage bonus: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.4,
+    0.6
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "NearbyDamageBonus": [
+  {
+   "desc": "<sprite name=\"Quality\"> Max damage (1 enemy in radius): ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.3,
+    0.4
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Firework": [
+  {
+   "desc": "<sprite name=\"Quality\"> Large firework chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    15.0,
+    30.0,
+    60.0,
+    100.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  },
+  {
+   "desc": "<sprite name=\"Quality\"> Large firework damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    4.0,
+    4.5,
+    5.5,
+    6.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Medkit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Healing zone radius: ",
+   "vt": "Healing",
+   "un": "Meters",
+   "v": [
+    7.0,
+    15.0,
+    25.0,
+    40.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  },
+  {
+   "desc": "<sprite name=\"Quality\"> Healing zone duration: ",
+   "vt": "Healing",
+   "un": "Seconds",
+   "v": [
+    15.0,
+    30.0,
+    45.0,
+    60.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Dagger": [
+  {
+   "desc": "<sprite name=\"Quality\"> Additional daggers: ",
+   "vt": "Damage",
+   "un": "Number",
+   "v": [
+    2.0,
+    5.0,
+    8.0,
+    10.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "PermanentDebuffOnHit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Venom chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    5.0,
+    8.0,
+    12.0,
+    15.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "WarpedEcho": [
+  {
+   "desc": "<sprite name=\"Quality\"> Echo chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    10.0,
+    15.0,
+    20.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  },
+  {
+   "desc": "<sprite name=\"Quality\"> Max echo stacks: ",
+   "vt": "Utility",
+   "un": "Number",
+   "v": [
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "MoreMissile": [
+  {
+   "desc": "<sprite name=\"Quality\"> Skill missile damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "NovaOnHeal": [
+  {
+   "desc": "<sprite name=\"Quality\"> Skull damage increase: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ImmuneToDebuff": [
+  {
+   "desc": "<sprite name=\"Quality\"> Debuff reflect radius: ",
+   "vt": "Utility",
+   "un": "Meters",
+   "v": [
+    25.0,
+    50.0,
+    75.0,
+    100.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BFG": [
+  {
+   "desc": "<sprite name=\"Quality\"> Explosion/zap radius bonus: ",
+   "vt": "Damage",
+   "un": "Meters",
+   "v": [
+    7.0,
+    15.0,
+    25.0,
+    35.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  },
+  {
+   "desc": "<sprite name=\"Quality\"> Damage increase over time %/s: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    1.5,
+    3.0,
+    6.0,
+    10.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BonusGoldPackOnKill": [
+  {
+   "desc": "<sprite name=\"Quality\"> Damage per 25 gold: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.01,
+    0.015,
+    0.02,
+    0.03
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "HealWhileSafe": [
+  {
+   "desc": "<sprite name=\"Quality\"> Health gained per kill: ",
+   "vt": "Healing",
+   "un": "Number",
+   "v": [
+    0.0,
+    4.0,
+    8.0,
+    12.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "SecondarySkillMagazine": [
+  {
+   "desc": "<sprite name=\"Quality\"> Secondary recharge chance: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    10.0,
+    25.0,
+    40.0,
+    60.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Bear": [
+  {
+   "desc": "<sprite name=\"Quality\"> Block invulnerability: ",
+   "vt": "Armor",
+   "un": "Seconds",
+   "v": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "IgniteOnKill": [
+  {
+   "desc": "<sprite name=\"Quality\"> Fire duration bonus: ",
+   "vt": "Damage",
+   "un": "Seconds",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ExplodeOnDeath": [
+  {
+   "desc": "<sprite name=\"Quality\"> Explosion size increase: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ChainLightning": [
+  {
+   "desc": "<sprite name=\"Quality\"> Extra chain targets: ",
+   "vt": "Damage",
+   "un": "Number",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Missile": [
+  {
+   "desc": "<sprite name=\"Quality\"> Missile damage bonus: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "StickyBomb": [
+  {
+   "desc": "<sprite name=\"Quality\"> Sticky bomb chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "StunChanceOnHit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Stun chance: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "AttackSpeedOnCrit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Attack speed on crit: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "HealOnCrit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Crit heal bonus: ",
+   "vt": "Healing",
+   "un": "Percentage",
+   "v": [
+    0.02,
+    0.04,
+    0.06,
+    0.1
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Infusion": [
+  {
+   "desc": "<sprite name=\"Quality\"> Max health per kill: ",
+   "vt": "Healing",
+   "un": "Number",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ExecuteLowHealthElite": [
+  {
+   "desc": "<sprite name=\"Quality\"> Elite execute threshold: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.05,
+    0.1,
+    0.15,
+    0.25
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "SprintArmor": [
+  {
+   "desc": "<sprite name=\"Quality\"> Sprint armor: ",
+   "vt": "Armor",
+   "un": "Number",
+   "v": [
+    30.0,
+    60.0,
+    90.0,
+    120.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "JumpBoost": [
+  {
+   "desc": "<sprite name=\"Quality\"> Jump boost: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.35,
+    0.5
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "PersonalShield": [
+  {
+   "desc": "<sprite name=\"Quality\"> Shield % of max HP: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.08,
+    0.12,
+    0.18,
+    0.25
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "FlatHealth": [
+  {
+   "desc": "<sprite name=\"Quality\"> Health per objective step: ",
+   "vt": "Healing",
+   "un": "Number",
+   "v": [
+    25.0,
+    50.0,
+    75.0,
+    100.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "OutOfCombatArmor": [
+  {
+   "desc": "<sprite name=\"Quality\"> Out-of-combat armor: ",
+   "vt": "Armor",
+   "un": "Number",
+   "v": [
+    20.0,
+    40.0,
+    70.0,
+    100.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "MoveSpeedOnKill": [
+  {
+   "desc": "<sprite name=\"Quality\"> Move speed on kill: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.2,
+    0.4,
+    0.6,
+    1.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "DeathMark": [
+  {
+   "desc": "<sprite name=\"Quality\"> Soul strike chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "IncreaseHealing": [
+  {
+   "desc": "<sprite name=\"Quality\"> Healing multiplier: ",
+   "vt": "Healing",
+   "un": "Percentage",
+   "v": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BounceNearby": [
+  {
+   "desc": "<sprite name=\"Quality\"> Extra hook targets: ",
+   "vt": "Damage",
+   "un": "Number",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "NovaOnLowHealth": [
+  {
+   "desc": "<sprite name=\"Quality\"> Nova damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    20.0,
+    40.0,
+    60.0,
+    100.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ExtraLife": [
+  {
+   "desc": "<sprite name=\"Quality\"> Revive invulnerability: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    2.0,
+    3.0,
+    4.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "GhostOnKill": [
+  {
+   "desc": "<sprite name=\"Quality\"> Ghost duration: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    15.0,
+    30.0,
+    45.0,
+    60.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "UtilitySkillMagazine": [
+  {
+   "desc": "<sprite name=\"Quality\"> Extra utility charges: ",
+   "vt": "Utility",
+   "un": "Number",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "KillEliteFrenzy": [
+  {
+   "desc": "<sprite name=\"Quality\"> Frenzy duration: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    2.0,
+    4.0,
+    6.0,
+    8.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "HeadHunter": [
+  {
+   "desc": "<sprite name=\"Quality\"> Elite buff duration: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    4.0,
+    8.0,
+    12.0,
+    16.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "TeslaCoil": [
+  {
+   "desc": "<sprite name=\"Quality\"> Tesla range: ",
+   "vt": "Damage",
+   "un": "Meters",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Icicle": [
+  {
+   "desc": "<sprite name=\"Quality\"> Icicle radius: ",
+   "vt": "Damage",
+   "un": "Meters",
+   "v": [
+    3.0,
+    6.0,
+    9.0,
+    12.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "LaserTurbine": [
+  {
+   "desc": "<sprite name=\"Quality\"> Disc damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Plant": [
+  {
+   "desc": "<sprite name=\"Quality\"> Healing radius: ",
+   "vt": "Healing",
+   "un": "Meters",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Seed": [
+  {
+   "desc": "<sprite name=\"Quality\"> Heal on hit: ",
+   "vt": "Healing",
+   "un": "Number",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "SlowOnHit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Slow duration: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Thorns": [
+  {
+   "desc": "<sprite name=\"Quality\"> Razorwire targets: ",
+   "vt": "Damage",
+   "un": "Number",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "WarCryOnMultiKill": [
+  {
+   "desc": "<sprite name=\"Quality\"> Berzerk duration: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    2.0,
+    4.0,
+    6.0,
+    8.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "SprintOutOfCombat": [
+  {
+   "desc": "<sprite name=\"Quality\"> Out-of-combat speed: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.3,
+    0.5,
+    0.7,
+    1.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Phasing": [
+  {
+   "desc": "<sprite name=\"Quality\"> Stealth duration: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    3.0,
+    5.0,
+    7.0,
+    10.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "EquipmentMagazine": [
+  {
+   "desc": "<sprite name=\"Quality\"> Extra equipment charges: ",
+   "vt": "Utility",
+   "un": "Number",
+   "v": [
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "AutoCastEquipment": [
+  {
+   "desc": "<sprite name=\"Quality\"> Equipment cooldown reduction: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.15,
+    0.3,
+    0.45,
+    0.6
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "MinorConstructOnKill": [
+  {
+   "desc": "<sprite name=\"Quality\"> Construct on equipment use chance: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    10.0,
+    20.0,
+    35.0,
+    50.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ParentEgg": [
+  {
+   "desc": "<sprite name=\"Quality\"> Heal on hit taken: ",
+   "vt": "Healing",
+   "un": "Number",
+   "v": [
+    15.0,
+    30.0,
+    45.0,
+    75.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Knurl": [
+  {
+   "desc": "<sprite name=\"Quality\"> Earthquake chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "RoboBallBuddy": [
+  {
+   "desc": "<sprite name=\"Quality\"> Probe damage per ally: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BeetleGland": [
+  {
+   "desc": "<sprite name=\"Quality\"> Guard damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.5,
+    1.0,
+    1.5,
+    2.5
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "TitanGoldDuringTP": [
+  {
+   "desc": "<sprite name=\"Quality\"> Aurelionite damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "SiphonOnLowHealth": [
+  {
+   "desc": "<sprite name=\"Quality\"> Siphon targets: ",
+   "vt": "Healing",
+   "un": "Number",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "SprintWisp": [
+  {
+   "desc": "<sprite name=\"Quality\"> Wisp damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "LightningStrikeOnHit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Lightning chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "FireballsOnHit": [
+  {
+   "desc": "<sprite name=\"Quality\"> Magma ball chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    5.0,
+    10.0,
+    15.0,
+    25.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BleedOnHitAndExplode": [
+  {
+   "desc": "<sprite name=\"Quality\"> Bleed explosion damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    2.0,
+    3.0,
+    4.0,
+    6.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "Mushroom": [
+  {
+   "desc": "<sprite name=\"Quality\"> Healing radius: ",
+   "vt": "Healing",
+   "un": "Meters",
+   "v": [
+    3.0,
+    6.0,
+    10.0,
+    15.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "MushroomVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Heal % while sprinting: ",
+   "vt": "Healing",
+   "un": "Percentage",
+   "v": [
+    0.01,
+    0.02,
+    0.03,
+    0.05
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BearVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Block cooldown reduction: ",
+   "vt": "Utility",
+   "un": "Percentage",
+   "v": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "BleedOnHitVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Collapse damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.5,
+    1.0,
+    1.5,
+    2.5
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "CritGlassesVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Collapse crit chance: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.05,
+    0.1,
+    0.15,
+    0.25
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "MissileVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Missile damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    0.4,
+    0.8,
+    1.2,
+    2.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ChainLightningVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Polylute hits: ",
+   "vt": "Damage",
+   "un": "Number",
+   "v": [
+    2.0,
+    4.0,
+    6.0,
+    10.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "ElementalRingVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Singularity damage: ",
+   "vt": "Damage",
+   "un": "Percentage",
+   "v": [
+    2.0,
+    4.0,
+    6.0,
+    10.0
+   ],
+   "scale": 100.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "SlowOnHitVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Root duration: ",
+   "vt": "Utility",
+   "un": "Seconds",
+   "v": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ],
+ "EquipmentMagazineVoid": [
+  {
+   "desc": "<sprite name=\"Quality\"> Special charges: ",
+   "vt": "Utility",
+   "un": "Number",
+   "v": [
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "scale": 1.0,
+   "decay": false,
+   "highest": false
+  }
+ ]
+}

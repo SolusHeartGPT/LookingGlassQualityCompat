@@ -1,0 +1,12 @@
+{
+  "name": "LookingGlassQualityCompat",
+  "version_number": "1.22.4",
+  "website_url": "",
+  "description": "LookingGlass + Quality compatibility, including ClassicItemsQuality Royal Favor blue-orb stats.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2113",
+    "DropPod-LookingGlass-1.16.4",
+    "Goorakh-Quality-0.8.8",
+    "Rune580-Risk_Of_Options-2.8.6"
+  ]
+}
