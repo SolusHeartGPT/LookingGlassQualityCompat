@@ -31,7 +31,7 @@ Simple additive tier stacking for quality items.
 
 ![](images/ATG-Mixed-Tier-Stacking.png)
 
-different tiers of ATG both stacking additively for dmg and big missile proc chance + highest quality for normal missile proc chance.
+Different tiers of ATG both stacking additively for dmg and big missile proc chance + highest quality for normal missile proc chance.
 
 ![](images/ATG-Proc-Luck.png)
 
