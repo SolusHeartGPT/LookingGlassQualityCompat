@@ -38,11 +38,9 @@ Different tiers of ATG both stacking additively for dmg and big missile proc cha
 Also proc chance scaling with clover.
 
 ![](images/unique-mixed-tier.png)
-
-Effects that does hyperbolic calculation and multiplicative.
-
 ![](images/explosion_going_past_bonus.png)
 
+Effects that does hyperbolic calculation and multiplicative.
 Unique case like will o wisp quality effect increasing explosion size for affected items and extra dmg for going past 1.0 proc coef.
 
 And more!
