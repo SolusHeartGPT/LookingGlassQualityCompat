@@ -25,7 +25,13 @@ Compatibility bridge to makes [LookingGlass](https://thunderstore.io/package/Dro
 | Expanded secondary formulas         | Adds quality-aware secondary stat calculations to existing item groups.                           |
 | Optional mod detection              | Detects integrations such as ClassicItemsQuality, MoreQuality and Faithful.                       |
 ## Features Showcase
+![Simple additive tier stacking for quality items.](images/effective-stacks.png)
 
+![Different tiers of ATG both stacking additively for dmg and big missile proc chance + highest quality for normal missile proc chance.](images/ATG-Mixed Tier Stacking.png)
+
+![Also proc chance scaling with clover.](images/ATG-Proc-Luck.png)
+
+![Effects that does hyperbolic calculation and multiplicative.](images/unique-mixed-tier.png)
 
 
 
