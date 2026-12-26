@@ -1,6 +1,7 @@
 # LookingGlass Quality Compat
 
-Compatibility bridge to makes [LookingGlass](https://thunderstore.io/package/DropPod/LookingGlass/) item tooltips show **Quality** stacking correctly: secondary lines, mixed-tier totals, equipment stats, and optional supports for other modded quality items.
+Compatibility bridge to makes [LookingGlass](https://thunderstore.io/package/DropPod/LookingGlass/) item tooltips show **Quality** stacking correctly: secondary lines, mixed-tier totals, equipment stats, and optional supports for other modded quality items. 
+Me like numbers.
 
 ## Requirements
 
@@ -30,18 +31,16 @@ Compatibility bridge to makes [LookingGlass](https://thunderstore.io/package/Dro
 Simple additive tier stacking for quality items.
 
 ![](images/ATG-Mixed-Tier-Stacking.png)
-
-Different tiers of ATG both stacking additively for dmg and big missile proc chance + highest quality for normal missile proc chance.
-
 ![](images/ATG-Proc-Luck.png)
 
+Different tiers of ATG both stacking additively for dmg and big missile proc chance + highest quality for normal missile proc chance.
 Also proc chance scaling with clover.
 
 ![](images/unique-mixed-tier.png)
-![](images/explosion_going_past_bonus.png)
+
 Effects that does hyperbolic calculation and multiplicative.
 
-
+![](images/explosion_going_past_bonus.png)
 
 Unique case like will o wisp quality effect increasing explosion size for affected items and extra dmg for going past 1.0 proc coef.
 
