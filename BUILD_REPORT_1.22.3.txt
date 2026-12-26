@@ -1,8 +1,0 @@
-LookingGlassQualityCompat 1.22.3
-Compiler: Roslyn 4.11.0 (SDK 8.0.428)
-Target: .NET Standard 2.1
-Result: SUCCESS
-Errors: 0
-Warnings: 1 (CS1701: RiskOfOptions references netstandard 2.0; compilation targets netstandard 2.1)
-Changes: ClassicItemsQuality Hotfix80 Royal Favor collectible blue-orb stats.
-Note: Compilation verified; in-game tooltip integration has not yet been tested.
