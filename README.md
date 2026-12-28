@@ -7,12 +7,12 @@ Me like numbers.
 
 ## Requirements
 
-- BepInEx
-- LookingGlass
-- Quality
-- Risk of Options (config UI)
+- [BepInEx](https://thunderstore.io/c/riskofrain2/p/bbepis/BepInExPack/)
+- [LookingGlass](https://thunderstore.io/c/riskofrain2/p/DropPod/LookingGlass/)
+- [Quality](https://thunderstore.io/c/riskofrain2/p/Goorakh/Quality/)
+- [Risk of Options (config UI)](https://thunderstore.io/c/riskofrain2/p/Rune580/Risk_Of_Options/)
 
-## Features (1.0.0)
+## Features (1.0.2)
 
 | Feature                             | Description                                                                                       |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -48,10 +48,10 @@ And more!
 
 ### Supported integrations 
 
-- Quality (ItemQualities)
-- ClassicItemsQuality
-- MoreQuality
-- Faithful
+- [Quality](https://thunderstore.io/c/riskofrain2/p/Goorakh/Quality/)
+- ClassicItemsQuality (WIP)
+- [MoreQuality(Starstorm2)](https://thunderstore.io/package/Rewouh/MoreQuality/)
+- [Faithful](https://thunderstore.io/c/riskofrain2/p/SpilledSoup_Projects/Faithful/)
 
 ## Install
 
@@ -63,6 +63,7 @@ Manual: place `LookingGlassQualityCompat.dll` in `BepInEx/plugins/`.
 
 * **[LookingGlass](https://github.com/Wet-Boys/LookingGlass)** by **Wet-Boys (DropPod)** Referenced for UI/stat integration and adapted for quality items stats calculation formulas. Licensed under **LGPL-3.0**.
 * **[Quality (RoR2_ItemQualities)](https://github.com/Goorakh/RoR2_ItemQualities)** by **Goorakh** Referenced for Quality tier hooks, formulas and item definitions. Licensed under the **MIT License** (`Copyright (c) 2025 Gorakh`).
+* **[Starstorm2](https://github.com/TeamMoonstorm/Starstorm2)** by **TeamMoonstorm** Referenced for formulas and item definitions. Licensed under **GPL-3.0**.
 * **[Faithful](https://github.com/Matt-Wild/faithful)** by **Matt-Wild** Referenced for Quality tier hooks, formulas and item definitions.
 
 This compatibility mod is licensed under the **GNU Lesser General Public License v3.0 (LGPL-3.0)**. Full source code is available on [GitHub](https://github.com/SolusHeartGPT/LookingGlassQualityCompat).

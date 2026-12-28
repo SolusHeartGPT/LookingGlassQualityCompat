@@ -53,6 +53,13 @@ namespace LookingGlassQualityCompat
 
         // ---------- ClassicItemsQuality's config (optional, by reflection) ----------
 
+        private static QualitySecondaryStats.SecondaryLine FromPlayer(
+            QualitySecondaryStats.SecondaryLine line, System.Func<RoR2.CharacterMaster, float> read)
+        {
+            line.FromMaster = read;
+            return line;
+        }
+
         private static void ReadConfig()
         {
             Type config = AppDomain.CurrentDomain.GetAssemblies()
@@ -159,15 +166,16 @@ namespace LookingGlassQualityCompat
                 L("Healing reserve cap (max health)", Heal, Pct, c => T(c, .05f, .08f, .12f, .18f) * Q(c)));
             Item("FIRESHIELD", "FireShield",
                 L("Burning ground strength (vs. Molotov)", Dmg, Pct, c => T(c, .25f, .50f, .75f, 1f) * Q(c)),
-                L("Burning ground radius", Util, Met, c => T(c, 8f, 10f, 12f, 14f), kind: SecondaryKind.Highest),
-                L("Burning ground duration", Util, Sec, c => T(c, 2f, 3f, 4f, 5f), kind: SecondaryKind.Highest));
+                L("Burning ground radius", Util, Met, c => T(c, 5f, 6f, 7f, 8f), kind: SecondaryKind.Highest),
+                L("Burning ground duration", Util, Sec, c => T(c, 2f, 3f, 4f, 5f), kind: SecondaryKind.Highest),
+                L("Extra fire pools", Dmg, Num, c => Q(c) == 0 ? 0f : Mathf.Min(6f, TI(c, 1, 1, 2, 3) + Extra(c)), kind: SecondaryKind.Custom));
             Item("BITTERROOT", "BitterRoot",
                 L("Kill-regeneration bonus", Heal, Pct, c => T(c, .25f, .35f, .50f, .75f) * Q(c)),
                 L("Overhealing turned into barrier", Heal, Pct, c => T(c, .08f, .15f, .22f, .30f), kind: SecondaryKind.Highest));
             Item("LIFESAVINGS", "LifeSavings",
                 L("Gold every 3 seconds", Util, Num, c => TI(c, 4, 5, 6, 8) * Q(c)),
                 L("Interest rate", Util, Pct, c => T(c, .01f, .02f, .03f, .05f) + T(c, .005f, .01f, .015f, .025f) * Extra(c), kind: SecondaryKind.Custom),
-                L("Maximum interest payout", Util, Num, c => TI(c, 50, 150, 400, 1000), kind: SecondaryKind.Highest),
+                L("Maximum interest payout", Util, Num, c => TI(c, 20, 40, 80, 150), kind: SecondaryKind.Highest),
                 L("Interest interval", Util, Sec, c => T(c, 5f, 4f, 3f, 2f), kind: SecondaryKind.Highest));
             Item("WEAKENONCONTACT", "WeakenOnContact",
                 L("Contagion cloud radius", Util, Met, c => T(c, 12f, 14f, 16f, 18f), kind: SecondaryKind.Highest),
@@ -182,12 +190,13 @@ namespace LookingGlassQualityCompat
                 L("Crit damage per Snake Eyes stack", Dmg, Pct, c => T(c, .02f, .03f, .04f, .05f) * Q(c)));
             Item("PENNY", "RazorPenny",
                 L("Bleed chance on critical hit", Dmg, Pct,
-                    c => Q(c) == 0 ? 0f : Mathf.Min(1f, T(c, .10f, .20f, .30f, .40f) + .10f * Extra(c)), RollKind.Single, SecondaryKind.Custom),
-                L("Bloodlust attack speed", Dmg, Pct, c => T(c, .10f, .20f, .30f, .40f) * Q(c)));
+                    c => Q(c) == 0 ? 0f : Mathf.Min(1f, T(c, .10f, .20f, .30f, .40f) * (1f + .5f * Extra(c))), RollKind.Single, SecondaryKind.Custom),
+                L("Bloodlust attack speed", Dmg, Pct, c => Q(c) == 0 ? 0f : T(c, .10f, .20f, .30f, .40f) * (1f + .5f * Extra(c)), kind: SecondaryKind.Custom));
             Item("ARCANEBLADES", "ArcaneBlades",
-                L("Spell Resonance damage bonus", Dmg, Pct, c => T(c, .10f, .20f, .35f, .50f) * Q(c)));
+                L("Spectral blade damage", Dmg, Pct, c => T(c, .8f, 1.2f, 1.8f, 2.5f), kind: SecondaryKind.Highest),
+                L("Spectral blades per volley", Dmg, Num, c => Q(c) == 0 ? 0f : Q(c), kind: SecondaryKind.Custom));
             Item("56LEAFCLOVER", "Clover",
-                L("Pity gained per failed roll", Util, Pct, c => T(c, .05f, .07f, .11f, .20f) * Q(c)));
+                L("Pity gained per failed roll", Util, Pct, c => T(c, .02f, .03f, .04f, .06f) * Q(c)));
             Item("ARMSRACE", "ArmsRace",
                 L("Marked-target damage bonus", Dmg, Pct, c => T(c, .05f, .08f, .12f, .18f) * Q(c)),
                 L("Missile chain chance", Util, Pct, c => T(c, .05f, .10f, .20f, .35f), RollKind.Single, kind: SecondaryKind.Highest),
@@ -198,10 +207,10 @@ namespace LookingGlassQualityCompat
                     : (TI(c, 1, 2, 4, 10) + Mathf.Floor((Run.instance ? Run.instance.GetRunStopwatch() : 0f) / 300f)) * Q(c)));
             Item("PRISONSHACKLES", "PrisonShackles",
                 L("Extra damage chance", Dmg, Pct, c => T(c, .10f, .15f, .25f, .40f), RollKind.Single, kind: SecondaryKind.Highest),
-                L("Extra damage", Dmg, Pct, c => T(c, .10f, .20f, .30f, .40f) * Q(c)));
+                L("Extra damage", Dmg, Pct, c => Q(c) == 0 ? 0f : T(c, .10f, .20f, .30f, .40f) + .10f * Strength * Extra(c), kind: SecondaryKind.Custom));
             Item("SMARTSHOPPER", "SmartShopper",
                 L("Gold burst chance", Util, Pct, c => T(c, .08f, .14f, .24f, .40f), RollKind.Single, kind: SecondaryKind.Highest),
-                L("Gold per burst", Util, Num, c => TI(c, 6, 12, 24, 45) * Q(c)),
+                L("Gold per burst", Util, Num, c => TI(c, 6, 10, 18, 30) * Q(c)),
                 L("Purchase cashback", Util, Pct, c => T(c, .10f, .15f, .20f, .30f), kind: SecondaryKind.Highest),
                 L("Cashback movement speed", Util, Pct, c => T(c, .075f, .15f, .28f, .40f) * Q(c)),
                 L("Cashback buff duration", Util, Sec, c => K(c, 10f), kind: SecondaryKind.Highest));
@@ -255,16 +264,19 @@ namespace LookingGlassQualityCompat
                 L("Speed after shield break", Util, Pct, c => T(c, .10f, .15f, .25f, .40f), kind: SecondaryKind.Highest),
                 L("Shield-break bonus duration", Util, Sec, c => T(c, 2.5f, 3f, 4f, 5f), kind: SecondaryKind.Highest));
             Item("MORTARTUBE", "MortarTube",
-                L("Mortar chance", Dmg, Pct, c => T(c, .12f, .14f, .16f, .20f), RollKind.Single, kind: SecondaryKind.Highest),
-                L("Large mortar chance when a mortar fires (additive per stack, max 100%)", Dmg, Pct, c => Q(c) == 0 ? 0f : Mathf.Min(1f, T(c, .12f, .20f, .30f, .40f) * Q(c)), RollKind.Single, kind: SecondaryKind.Custom),
+                L("Quality proc", Dmg, Pct, c => T(c, .12f, .14f, .16f, .20f), RollKind.Single, kind: SecondaryKind.Highest),
+                L("Large mortar chance", Dmg, Pct, c => Q(c) == 0 ? 0f : Mathf.Min(1f, T(c, .12f, .20f, .30f, .40f) * Q(c)), RollKind.Single, kind: SecondaryKind.Custom),
                 L("Large mortar damage", Dmg, Pct, c => T(c, 3f, 4f, 5f, 6f) * Q(c)),
-                L("Large mortar size", Util, Pct, c => T(c, 1.25f, 1.5f, 1.75f, 2f), kind: SecondaryKind.Highest));
+                L("Large mortar size", Util, Pct, c => T(c, 1.25f, 1.5f, 1.75f, 2f), kind: SecondaryKind.Highest),
+                FromPlayer(L("Explosion radius bonus from Will-o'-the-wisp", Util, Pct, c => 0f, kind: SecondaryKind.Custom),
+                    BaseLineFolds.WispRadiusBonus));
             Item("THALLIUM", "Thallium",
                 L("Attack speed reduction when saturated", Util, Pct, c => Q(c) == 0 ? 0f
                     : Mathf.Clamp01(T(c, .20f, .25f, .30f, .35f) + T(c, .10f, .125f, .15f, .20f) * Extra(c)), kind: SecondaryKind.Custom),
                 L("Armor reduction when saturated", Util, Num, c => Q(c) == 0 ? 0f
                     : T(c, 10f, 15f, 20f, 25f) + 10f * Strength * Extra(c), kind: SecondaryKind.Custom),
-                L("Ticks to saturate", Util, Num, c => K(c, 4f), kind: SecondaryKind.Highest));
+                L("Ticks to saturate", Util, Num, c => K(c, 4f), kind: SecondaryKind.Highest),
+                L("Lethal Dose (of victim's damage)", Dmg, Pct, c => T(c, 1f, 1.5f, 2.25f, 3.5f) * (1f + .5f * Extra(c)), kind: SecondaryKind.Custom));
             Item("PERMAFROST", "Permafrost",
                 L("Death-shatter damage", Dmg, Pct, c => Q(c) == 0 ? 0f
                     : T(c, 2.5f, 3f, 4f, 6f) + T(c, 2f, 2.5f, 3.8f, 5f) * Extra(c), kind: SecondaryKind.Custom),
@@ -292,9 +304,11 @@ namespace LookingGlassQualityCompat
                 L("Barrage duration", Util, Sec, c => K(c, 6f), kind: SecondaryKind.Highest),
                 L("Barrage stun", Util, Sec, c => K(c, 3f), kind: SecondaryKind.Highest));
             Item("MUCONSTRUCT", "MuConstruct",
-                L("Attack and move speed per Overcharge", Dmg, Pct, c => T(c, .02f, .03f, .04f, .06f)),
-                L("Maximum Overcharge stacks", Util, Num, c => TI(c, 2, 3, 5, 8) * Q(c)),
-                L("Overcharge duration", Util, Sec, c => K(c, 6f), kind: SecondaryKind.Highest));
+                L("Attack and move speed per Overcharge", Dmg, Pct, c => T(c, .04f, .04f, .05f, .05f)),
+                L("Maximum Overcharge stacks", Util, Num, c => TI(c, 3, 5, 6, 8) * Q(c)),
+                L("Overcharge duration", Util, Sec, c => K(c, 6f), kind: SecondaryKind.Highest),
+                L("Overclock laser damage", Dmg, Pct, c => T(c, 3f, 4f, 5f, 6f), kind: SecondaryKind.Highest),
+                L("Overclock targets", Dmg, Num, c => Q(c) == 0 ? 0f : TI(c, 1, 2, 3, 5) + Extra(c), kind: SecondaryKind.Custom));
 
             return table;
         }

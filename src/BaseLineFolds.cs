@@ -8,6 +8,7 @@
 using System;
 using System.Collections.Generic;
 using ItemQualities;
+using RoR2;
 using UnityEngine;
 
 namespace LookingGlassQualityCompat
@@ -24,6 +25,7 @@ namespace LookingGlassQualityCompat
             public string BaseLabel;   // LookingGlass's line
             public string DropLabel;   // our line that it replaces; null to keep every line
             public bool UsesWispCopies; // counts come from quality Will-o'-the-wisp, not the hovered item
+            public bool LuckRolled;     // the folded value is a chance that luck rerolls
             public Func<ItemQualityCounts, float, float> Apply;
         }
 
@@ -33,6 +35,13 @@ namespace LookingGlassQualityCompat
         private static readonly Dictionary<string, Fold> Folds =
             new Dictionary<string, Fold>(StringComparer.OrdinalIgnoreCase)
         {
+            // Quality replaces Mortar Tube's base proc chance, so show it on the base "Chance" line.
+            ["MORTARTUBE"] = new Fold
+            {
+                BaseLabel = "Chance", DropLabel = "Quality proc", LuckRolled = true,
+                Apply = (c, chance) => (c.LegendaryCount > 0 ? .20f : c.EpicCount > 0 ? .16f : c.RareCount > 0 ? .14f : .12f)
+                    * ClassicItemsStats.GlobalStrength(),
+            },
             ["STICKYBOMB"] = new Fold
             {
                 BaseLabel = "Explosion Radius", DropLabel = "Bomb size",
@@ -78,6 +87,14 @@ namespace LookingGlassQualityCompat
             "EXPLODEONDEATH", "EXPLODEONDEATHVOID", "IGNITEONKILL", "BEHEMOTH", "STICKYBOMB",
             "BLEEDONHITANDEXPLODE", "JUMPDAMAGESTRIKE",
         };
+
+        /// <summary>How much wider quality Will-o'-the-wisp makes this player's explosions (2 = +200%).</summary>
+        public static float WispRadiusBonus(CharacterMaster master)
+        {
+            return QualityStackHelper.TryGetGroup(RoR2Content.Items.ExplodeOnDeath.itemIndex, out ItemQualityGroup wisp)
+                && TooltipContext.TryGetCounts(master, wisp, out ItemQualityCounts counts)
+                ? Wisp.Apply(counts, 1f) - 1f : 0f;
+        }
 
         private static float Sum(ItemQualityCounts c, float u, float r, float e, float l)
         {

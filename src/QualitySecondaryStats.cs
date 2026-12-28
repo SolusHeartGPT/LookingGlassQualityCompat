@@ -63,6 +63,12 @@ namespace LookingGlassQualityCompat
             /// Such a line is folded into LookingGlass's "Proc Chance" line when there is one.
             /// </summary>
             public float ProcBase;
+            /// <summary>Read straight from the player, such as health gained so far; overrides the tier values.</summary>
+            public Func<CharacterMaster, float> FromMaster;
+            /// <summary>Show the whole radius: add the item's own base, then the quality Wisp bonus.</summary>
+            public bool WispWidened;
+            public float BaseRadius;
+            public bool PercentIncrease; // tier value is a +X% increase on BaseRadius
 
             public float Evaluate(ItemQualityCounts counts)
             {
@@ -141,6 +147,8 @@ namespace LookingGlassQualityCompat
                     || (!string.IsNullOrEmpty(def.name) && QualitySecondaryData.Items.TryGetValue(def.name, out found));
 
             found = LuckRolls.Mark(token, MixedTierData.Apply(token, found));
+            found = WithHealthGained(token, found);
+            found = WithWispRadius(token, def.name, found);
             hit = found != null;
 
             if (!hit && Plugin.EnableUnverifiedAddonLines.Value)
@@ -151,6 +159,106 @@ namespace LookingGlassQualityCompat
 
             lines = Filter(found);
             return lines.Length > 0;
+        }
+
+        // Quality keeps a synced running total of the permanent health these two have granted.
+        private static SecondaryLine[] WithHealthGained(string token, SecondaryLine[] lines)
+        {
+            Func<CharacterMaster, float> total;
+            if (string.Equals(token, "INFUSION", StringComparison.OrdinalIgnoreCase))
+                total = master =>
+                {
+                    var tracker = master.GetComponent<CharacterMasterExtraStatsTracker>();
+                    return tracker ? tracker.QualityInfusionBonus : 0f;
+                };
+            else if (string.Equals(token, "FLATHEALTH", StringComparison.OrdinalIgnoreCase))
+                total = master =>
+                {
+                    var tracker = master.GetComponent<CharacterMasterExtraStatsTracker>();
+                    return tracker ? tracker.SteakBonus : 0f;
+                };
+            else
+                return lines;
+
+            var result = new List<SecondaryLine>(lines ?? new SecondaryLine[0]);
+            result.Add(new SecondaryLine
+            {
+                Description = "<sprite name=\"Quality\"> Total max health gained: ",
+                ValueType = ItemStatsDef.ValueType.Healing,
+                Units = ItemStatsDef.MeasurementUnits.Number,
+                Verified = true,
+                FromMaster = total,
+            });
+            return result.ToArray();
+        }
+
+        // Items whose explosions Quality widens but which have no radius line to fold the bonus into.
+        private static readonly HashSet<string> WispBonusLineItems = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "NovaOnLowHealth", "BearVoid", "Missile",
+            "CritGlassesVoid", "LaserTurbine", "MeteorAttackOnHighDamage", "FallBoots", "ShieldBooster",
+            "LightningStrikeOnHit", "FireballsOnHit",
+        };
+
+        private static SecondaryLine[] WithWispRadius(string token, string itemName, SecondaryLine[] lines)
+        {
+            if (!(token != null && WispBonusLineItems.Contains(token))
+                && !(itemName != null && WispBonusLineItems.Contains(itemName)))
+                return lines;
+
+            var result = new List<SecondaryLine>(lines ?? new SecondaryLine[0]);
+
+            // Where a line already shows the radius, widen that line instead of adding a bonus line.
+            string find = null;
+            float baseRadius = 0f;
+            if ("CritGlassesVoid".Equals(itemName, StringComparison.OrdinalIgnoreCase)) find = "Instakill radius";
+            else if ("FireballsOnHit".Equals(itemName, StringComparison.OrdinalIgnoreCase))
+            {
+                find = "Extra explosion radius";
+                baseRadius = 7f; // Quality's tooltip total is 7m plus the tier's extra radius
+            }
+            else if ("LightningStrikeOnHit".Equals(itemName, StringComparison.OrdinalIgnoreCase)) find = "Strike radius";
+            else if ("LaserTurbine".Equals(itemName, StringComparison.OrdinalIgnoreCase))
+            {
+                find = "Explosion radius";
+                baseRadius = 14f; // Quality's tooltip total is 14m plus the extra radius
+            }
+            else if ("ShieldBooster".Equals(itemName, StringComparison.OrdinalIgnoreCase))
+            {
+                find = "Pulse radius";
+                baseRadius = 12.5f; // base pulse; quality adds up to the tier's radius on top
+            }
+            else if ("MeteorAttackOnHighDamage".Equals(itemName, StringComparison.OrdinalIgnoreCase))
+            {
+                find = "Meteor radius";
+                baseRadius = 10f;
+            }
+            if (find != null)
+            {
+                int at = result.FindIndex(l => l.Description.IndexOf(find, StringComparison.OrdinalIgnoreCase) >= 0);
+                if (at >= 0)
+                {
+                    SecondaryLine line = result[at];
+                    line.WispWidened = true;
+                    line.BaseRadius = baseRadius;
+                    line.Description = line.Description.Replace("Extra explosion radius", "Explosion radius")
+                        .Replace("Pulse radius", "Max pulse radius");
+                    line.PercentIncrease = find == "Meteor radius";
+                    if (line.PercentIncrease) line.Units = ItemStatsDef.MeasurementUnits.Meters;
+                    result[at] = line;
+                    return result.ToArray();
+                }
+            }
+
+            result.Add(new SecondaryLine
+            {
+                Description = "<sprite name=\"Quality\"> Explosion radius bonus from Will-o'-the-wisp: ",
+                ValueType = ItemStatsDef.ValueType.Utility,
+                Units = ItemStatsDef.MeasurementUnits.Percentage,
+                Verified = true,
+                FromMaster = BaseLineFolds.WispRadiusBonus,
+            });
+            return result.ToArray();
         }
 
         private static string TokenBody(string nameToken)
@@ -262,7 +370,12 @@ namespace LookingGlassQualityCompat
             var folds = new List<KeyValuePair<int, BaseLineFolds.Fold>>(); // base line index -> fold
             // Every calculator type: LookingGlass uses calculateValuesFlat for Behemoth, Wisp and others.
             {
-                string token = TokenBody(ItemCatalog.GetItemDef(group.BaseItemIndex)?.nameToken);
+                string nameToken = ItemCatalog.GetItemDef(group.BaseItemIndex)?.nameToken;
+                // Classic Items names are CLASSICITEMSRETURNS_ITEM_X_NAME, so drop the mod prefix first.
+                const string classicPrefix = "CLASSICITEMSRETURNS_";
+                if (nameToken != null && nameToken.StartsWith(classicPrefix, StringComparison.OrdinalIgnoreCase))
+                    nameToken = nameToken.Substring(classicPrefix.Length);
+                string token = TokenBody(nameToken);
                 foreach (BaseLineFolds.Fold fold in BaseLineFolds.Find(token))
                 {
                     int at = enhanced.descriptions.FindIndex(0, baseLineCount,
@@ -307,7 +420,11 @@ namespace LookingGlassQualityCompat
                         continue;
                     if (source != null && TooltipContext.TryGetCounts(owner, source, out ItemQualityCounts counts)
                         && counts.TotalQualityCount > 0)
+                    {
                         values[at] = entry.Value.Apply(counts, values[at]);
+                        if (entry.Value.LuckRolled && owner != null)
+                            values[at] = LuckRolls.Apply(RollKind.Single, values[at], owner.luck);
+                    }
                 }
                 foreach (KeyValuePair<int, float> before in unchanged)
                     Mark(enhanced, before.Key, foldTexts[before.Key], values[before.Key] != before.Value);
@@ -495,6 +612,12 @@ namespace LookingGlassQualityCompat
             for (int i = 0; i < lines.Length; i++)
             {
                 float value = haveCounts ? lines[i].Evaluate(counts) : 0f;
+                if (lines[i].WispWidened && haveCounts && value > 0f)
+                    value = lines[i].PercentIncrease
+                        ? lines[i].BaseRadius * (1f + value) * (1f + BaseLineFolds.WispRadiusBonus(master))
+                        : (lines[i].BaseRadius + value) * (1f + BaseLineFolds.WispRadiusBonus(master));
+                if (lines[i].FromMaster != null)
+                    value = master != null ? lines[i].FromMaster(master) : 0f;
                 // A line with no copies behind it stays 0 whatever the luck.
                 if (value > 0f)
                     value = LuckRolls.Apply(lines[i].Roll, value, master.luck);

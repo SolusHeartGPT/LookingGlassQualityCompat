@@ -24,6 +24,7 @@ namespace LookingGlassQualityCompat
             public ItemStatsDef.ValueType ValueType;
             public ItemStatsDef.MeasurementUnits Units;
             public float Value;
+            public System.Func<float> Live; // read when the tooltip is drawn
         }
 
         private static Line L(string label, ItemStatsDef.ValueType vt, ItemStatsDef.MeasurementUnits units, float value)
@@ -78,8 +79,7 @@ namespace LookingGlassQualityCompat
                 case "RESETSKILLCOOLDOWN": // Gigantic Amethyst
                     return new[]
                     {
-                        L("Cooldown reset chance", Util, Pct, new[] { .25f, .30f, .35f, .40f }[t] * s),
-                        L("Damage bonus", Dmg, Pct, new[] { .25f, .30f, .40f, .50f }[t] * s),
+                        L("Next skill damage bonus", Dmg, Pct, new[] { .15f, .20f, .30f, .40f }[t] * s),
                     };
                 case "THQWIBS":
                     return new[]
@@ -87,6 +87,17 @@ namespace LookingGlassQualityCompat
                         L("Armor reduction per explosion", Util, Num, new[] { 1f, 1.5f, 2f, 3f }[t]),
                         L("Maximum armor-break stacks", Util, Num, 15f),
                         L("Armor-break duration", Util, Sec, 5f),
+                        new Line
+                        {
+                            Label = "Explosion radius bonus from Will-o'-the-wisp",
+                            ValueType = Util, Units = Pct,
+                            Live = () =>
+                            {
+                                var master = TooltipContext.CurrentMaster;
+                                if (!master) master = RoR2.LocalUserManager.GetFirstLocalUser()?.cachedMaster;
+                                return BaseLineFolds.WispRadiusBonus(master);
+                            },
+                        },
                     };
                 default:
                     return null;
@@ -172,7 +183,7 @@ namespace LookingGlassQualityCompat
                 while (values.Count < baseCount) values.Add(0f);
                 if (values.Count > baseCount) values.RemoveRange(baseCount, values.Count - baseCount);
                 values.Add(0f); // header
-                foreach (Line line in lines) values.Add(line.Value);
+                foreach (Line line in lines) values.Add(line.Live != null ? line.Live() : line.Value);
                 return values;
             }
 

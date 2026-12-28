@@ -1,6 +1,6 @@
 {
   "name": "LookingGlassQualityCompat",
-  "version_number": "1.0.0",
+  "version_number": "1.0.2",
   "website_url": "",
   "description": "Adds LookingGlass item stat descriptions and scaling formulas for Quality items. Include Optional supports for other modded quality items.",
   "dependencies": [
